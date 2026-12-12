@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Faktenlage</title>
+<meta name="description" content="Was Politik sagt, was sie beschließt und was davon belegt ist – mit Quelle zu jeder Aussage.">
+<meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0d12" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>try{var d=localStorage.getItem("faktenlage.darstellung");if(d==="hell"||d==="dunkel")document.documentElement.dataset.theme=d;}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="hintergrund" aria-hidden="true"></div>
+<header class="top">
+  <a href="#/" class="marke" aria-label="Faktenlage – Startseite"><span class="marke-punkt" aria-hidden="true"></span>Faktenlage</a>
+  <div class="kopf-knoepfe">
+    <a href="#/suche" class="rund" id="suche-knopf" title="Suchen">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" class="strich"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <span class="sr-only">Suchen</span>
+    </a>
+    <button id="menue-knopf" type="button" class="rund" aria-haspopup="dialog" aria-controls="menue" title="Einstellungen">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>
+      <span class="sr-only">Einstellungen</span>
+    </button>
+  </div>
+</header>
+<dialog id="menue" class="blatt" aria-labelledby="menue-titel">
+  <form method="dialog" class="blatt-kopf"><h2 id="menue-titel">Einstellungen</h2><button class="rund" value="zu" title="Schließen"><span aria-hidden="true">✕</span><span class="sr-only">Schließen</span></button></form>
+  <label class="blatt-zeile" for="sprache"><span>Sprache</span>
+    <select id="sprache" title="Sprache der Inhalte">
+      <option value="de">Deutsch</option><option value="einfach">Einfache Sprache</option>
+      <option value="en" lang="en">English</option><option value="tr" lang="tr">Türkçe</option>
+      <option value="ru" lang="ru">Русский</option><option value="ar" lang="ar">العربية</option>
+      <option value="pl" lang="pl">Polski</option><option value="uk" lang="uk">Українська</option>
+    </select></label>
+  <fieldset class="blatt-zeile segment"><legend>Darstellung</legend>
+    <label><input type="radio" name="darstellung" value="system"><span>Automatisch</span></label>
+    <label><input type="radio" name="darstellung" value="hell"><span>Hell</span></label>
+    <label><input type="radio" name="darstellung" value="dunkel"><span>Dunkel</span></label>
+  </fieldset>
+  <button id="vorlesen" type="button" class="blatt-zeile blatt-knopf" aria-pressed="false" title="Seite vorlesen"><span>Vorlesen</span><span aria-hidden="true">›</span></button>
+  <a href="#/feedback" class="blatt-zeile blatt-knopf" id="rueckmeldung"><span>Rückmeldung</span><span aria-hidden="true">›</span></a>
+  <a href="#/methodik" class="blatt-zeile blatt-knopf"><span>Methodik</span><span aria-hidden="true">›</span></a>
+</dialog>
+<main id="inhalt" tabindex="-1" aria-live="polite"></main>
+<nav class="tabs" aria-label="Hauptbereiche">
+  <a href="#/" data-tab="heute"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg><span>Heute</span></a>
+  <a href="#/themen" data-tab="themen"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Themen</span></a>
+  <a href="#/kalender" data-tab="kalender"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>Kalender</span></a>
+  <a href="#/meins" data-tab="meins"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c1.2-3.6 4-5.5 7-5.5s5.8 1.9 7 5.5"/></svg><span>Meins</span></a>
+</nav>
+<noscript><p class="hinweis">Faktenlage braucht JavaScript. Die Rohdaten liegen offen im Ordner <a href="daten/meta.json">daten/</a>.</p></noscript>
+</body>
+</html>

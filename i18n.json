@@ -1,0 +1,4370 @@
+{
+"(freiwillig)": {
+"ar": "(اختياري)",
+"en": "(optional)",
+"pl": "(opcjonalnie)",
+"ru": "(необязательно)",
+"tr": "(isteğe bağlı)",
+"uk": "(необов'язково)"
+},
+"1 Abstimmung": {
+"ar": "تصويت واحد",
+"en": "1 vote",
+"pl": "1 głosowanie",
+"ru": "1 голосование",
+"tr": "1 oylama",
+"uk": "1 голосування"
+},
+"1 Aussage": {
+"ar": "تصريح واحد",
+"en": "1 statement",
+"pl": "1 wypowiedź",
+"ru": "1 высказывание",
+"tr": "1 açıklama",
+"uk": "1 висловлювання"
+},
+"1 Aussage von Politikern": {
+"ar": "تصريح واحد لسياسيين",
+"en": "1 statement by politicians",
+"pl": "1 wypowiedź polityków",
+"ru": "1 высказывание политиков",
+"tr": "Siyasetçilerden 1 açıklama",
+"uk": "1 висловлювання політиків"
+},
+"1 Gesetz auf dem Weg": {
+"ar": "قانون واحد قيد الإعداد",
+"en": "1 law in progress",
+"pl": "1 ustawa w toku",
+"ru": "1 закон в процессе",
+"tr": "Süreçte 1 yasa",
+"uk": "1 закон у процесі"
+},
+"1 Koalitionszusage": {
+"ar": "وعد ائتلافي واحد",
+"en": "1 coalition pledge",
+"pl": "1 obietnica koalicji",
+"ru": "1 обещание коалиции",
+"tr": "1 koalisyon vaadi",
+"uk": "1 обіцянка коаліції"
+},
+"1 Meldung": {
+"ar": "خبر واحد",
+"en": "1 report",
+"pl": "1 wiadomość",
+"ru": "1 сообщение",
+"tr": "1 haber",
+"uk": "1 повідомлення"
+},
+"1 Nachricht": {
+"ar": "خبر واحد",
+"en": "1 news item",
+"pl": "1 wiadomość",
+"ru": "1 новость",
+"tr": "1 haber",
+"uk": "1 новина"
+},
+"1 Vorgang im Bundestag": {
+"ar": "إجراء واحد في البوندستاغ",
+"en": "1 Bundestag proceeding",
+"pl": "1 procedura w Bundestagu",
+"ru": "1 процедура в бундестаге",
+"tr": "Federal Mecliste 1 işlem",
+"uk": "1 процедура в бундестазі"
+},
+"1 wichtiges Thema": {
+"ar": "موضوع مهم واحد",
+"en": "1 important topic",
+"pl": "1 ważny temat",
+"ru": "1 важная тема",
+"tr": "1 önemli konu",
+"uk": "1 важлива тема"
+},
+"1. Durchgang im Bundesrat abgeschlossen": {
+"ar": "اكتملت القراءة الأولى في البوندسرات",
+"en": "First reading in the Bundesrat completed",
+"pl": "Pierwsze czytanie w Bundesracie zakończone",
+"ru": "Первое рассмотрение в бундесрате завершено",
+"tr": "Federal Konsey'de ilk görüşme tamamlandı",
+"uk": "Перший розгляд у бундесраті завершено"
+},
+"Abgelehnt": {
+"ar": "مرفوض",
+"en": "Rejected",
+"pl": "Odrzucono",
+"ru": "Отклонено",
+"tr": "Reddedildi",
+"uk": "Відхилено"
+},
+"Abgeordnete": {
+"ar": "النواب",
+"en": "MPs",
+"pl": "Posłowie",
+"ru": "Депутаты",
+"tr": "Milletvekilleri",
+"uk": "Депутати"
+},
+"Abgeschlossen": {
+"ar": "مكتمل",
+"en": "Completed",
+"pl": "Zakończono",
+"ru": "Завершено",
+"tr": "Tamamlandı",
+"uk": "Завершено"
+},
+"Ablehnung Geschäftsordnungsantrag": {
+"ar": "رُفض اقتراح إجرائي",
+"en": "Procedural motion rejected",
+"pl": "Odrzucenie wniosku formalnego",
+"ru": "Процедурное предложение отклонено",
+"tr": "Usul önergesi reddedildi",
+"uk": "Процедурну пропозицію відхилено"
+},
+"Ablehnung der Vorlage": {
+"ar": "رُفض المقترح",
+"en": "Bill rejected",
+"pl": "Odrzucenie projektu",
+"ru": "Проект отклонён",
+"tr": "Teklif reddedildi",
+"uk": "Проєкт відхилено"
+},
+"Ablehnung der Vorlagen": {
+"ar": "رُفضت المقترحات",
+"en": "Bills rejected",
+"pl": "Odrzucenie projektów",
+"ru": "Проекты отклонены",
+"tr": "Teklifler reddedildi",
+"uk": "Проєкти відхилено"
+},
+"Ablehnung des Änderungsantrags": {
+"ar": "رُفض التعديل",
+"en": "Amendment rejected",
+"pl": "Odrzucenie poprawki",
+"ru": "Поправка отклонена",
+"tr": "Değişiklik önergesi reddedildi",
+"uk": "Поправку відхилено"
+},
+"Ablehnung in Ausschussfassung": {
+"ar": "رُفض بصيغة اللجنة",
+"en": "Rejected in committee version",
+"pl": "Odrzucenie w wersji komisji",
+"ru": "Отклонено в редакции комитета",
+"tr": "Komisyon metniyle reddedildi",
+"uk": "Відхилено в редакції комітету"
+},
+"Abonnieren und offene Daten": {
+"ar": "الاشتراك والبيانات المفتوحة",
+"en": "Subscribe and open data",
+"pl": "Subskrypcja i otwarte dane",
+"ru": "Подписка и открытые данные",
+"tr": "Abone ol ve açık veri",
+"uk": "Підписка і відкриті дані"
+},
+"Abschlussbericht liegt vor": {
+"ar": "التقرير النهائي متاح",
+"en": "Final report available",
+"pl": "Jest raport końcowy",
+"ru": "Есть итоговый доклад",
+"tr": "Nihai rapor mevcut",
+"uk": "Є підсумкова доповідь"
+},
+"Abschnitte": {
+"ar": "الأقسام",
+"en": "Sections",
+"pl": "Sekcje",
+"ru": "Разделы",
+"tr": "Bölümler",
+"uk": "Розділи"
+},
+"Abstimmung": {
+"ar": "التصويت",
+"en": "Vote",
+"pl": "Głosowanie",
+"ru": "Голосование",
+"tr": "Oylama",
+"uk": "Голосування"
+},
+"Abstimmung steht an": {
+"ar": "تصويت قادم",
+"en": "Vote coming up",
+"pl": "Wkrótce głosowanie",
+"ru": "Предстоит голосование",
+"tr": "Oylama yaklaşıyor",
+"uk": "Попереду голосування"
+},
+"Abstimmung: {x}": {
+"ar": "التصويت: {x}",
+"en": "Vote: {x}",
+"pl": "Głosowanie: {x}",
+"ru": "Голосование: {x}",
+"tr": "Oylama: {x}",
+"uk": "Голосування: {x}"
+},
+"Abstimmungen": {
+"ar": "التصويتات",
+"en": "Votes",
+"pl": "Głosowania",
+"ru": "Голосования",
+"tr": "Oylamalar",
+"uk": "Голосування"
+},
+"Aktuell beteiligt": {
+"ar": "مشارك حاليًا",
+"en": "Currently involved",
+"pl": "Obecnie zaangażowany(a)",
+"ru": "Сейчас участвует",
+"tr": "Şu an dahil olduğu",
+"uk": "Зараз бере участь"
+},
+"Alle": {
+"ar": "الكل",
+"en": "All",
+"pl": "Wszystkie",
+"ru": "Все",
+"tr": "Tümü",
+"uk": "Усі"
+},
+"Alle Faktenchecks": {
+"ar": "كل تدقيقات الحقائق",
+"en": "All fact checks",
+"pl": "Wszystkie weryfikacje",
+"ru": "Все проверки фактов",
+"tr": "Tüm doğruluk kontrolleri",
+"uk": "Усі перевірки фактів"
+},
+"Alle Rohdaten der App als JSON:": {
+"ar": "كل البيانات الخام للتطبيق بصيغة JSON:",
+"en": "All raw data of the app as JSON:",
+"pl": "Wszystkie surowe dane aplikacji jako JSON:",
+"ru": "Все исходные данные приложения в JSON:",
+"tr": "Uygulamanın tüm ham verileri JSON olarak:",
+"uk": "Усі вихідні дані застосунку в JSON:"
+},
+"Alle Schritte ({n})": {
+"ar": "كل الخطوات ({n})",
+"en": "All steps ({n})",
+"pl": "Wszystkie etapy ({n})",
+"ru": "Все этапы ({n})",
+"tr": "Tüm adımlar ({n})",
+"uk": "Усі етапи ({n})"
+},
+"Alle Themen": {
+"ar": "كل المواضيع",
+"en": "All topics",
+"pl": "Wszystkie tematy",
+"ru": "Все темы",
+"tr": "Tüm konular",
+"uk": "Усі теми"
+},
+"Als erfüllt bewertet": {
+"ar": "قُيّم على أنه متحقق",
+"en": "Rated as fulfilled",
+"pl": "Oceniono jako spełnione",
+"ru": "Оценено как выполненное",
+"tr": "Yerine getirildi olarak değerlendirildi",
+"uk": "Оцінено як виконане"
+},
+"An wie vielen Tagen berichtet wurde (Woche)": {
+"ar": "عدد الأيام التي نُشر فيها الخبر (الأسبوع)",
+"en": "On how many days it was reported (week)",
+"pl": "Przez ile dni informowano (tydzień)",
+"ru": "Сколько дней о теме сообщали (неделя)",
+"tr": "Kaç gün haber yapıldı (hafta)",
+"uk": "Скільки днів повідомляли (тиждень)"
+},
+"Angaben der Organisation im Lobbyregister des Bundestages.": {
+"ar": "بيانات المنظمة في سجل جماعات الضغط في البوندستاغ.",
+"en": "Information from the organisation in the Bundestag lobby register.",
+"pl": "Dane organizacji w rejestrze lobbystów Bundestagu.",
+"ru": "Данные организации в реестре лоббистов бундестага.",
+"tr": "Kuruluşun Federal Meclis lobi sicilindeki beyanları.",
+"uk": "Дані організації в реєстрі лобістів бундестагу."
+},
+"Angenommen": {
+"ar": "اعتُمد",
+"en": "Adopted",
+"pl": "Przyjęto",
+"ru": "Принято",
+"tr": "Kabul edildi",
+"uk": "Прийнято"
+},
+"Annahme": {
+"ar": "اعتُمد",
+"en": "Adopted",
+"pl": "Przyjęcie",
+"ru": "Принято",
+"tr": "Kabul",
+"uk": "Прийнято"
+},
+"Annahme der Vorlage": {
+"ar": "اعتُمد المقترح",
+"en": "Bill adopted",
+"pl": "Przyjęcie projektu",
+"ru": "Проект принят",
+"tr": "Teklif kabul edildi",
+"uk": "Проєкт прийнято"
+},
+"Annahme der Vorlage in geänderter Fassung": {
+"ar": "اعتُمد المقترح بصيغة معدلة",
+"en": "Bill adopted in amended form",
+"pl": "Przyjęcie projektu w zmienionej wersji",
+"ru": "Проект принят в изменённой редакции",
+"tr": "Teklif değiştirilmiş haliyle kabul edildi",
+"uk": "Проєкт прийнято в зміненій редакції"
+},
+"Annahme des Änderungsantrags": {
+"ar": "اعتُمد التعديل",
+"en": "Amendment adopted",
+"pl": "Przyjęcie poprawki",
+"ru": "Поправка принята",
+"tr": "Değişiklik önergesi kabul edildi",
+"uk": "Поправку прийнято"
+},
+"Annahme einer Entschließung": {
+"ar": "اعتُمد قرار",
+"en": "Resolution adopted",
+"pl": "Przyjęcie rezolucji",
+"ru": "Резолюция принята",
+"tr": "Karar kabul edildi",
+"uk": "Резолюцію прийнято"
+},
+"Annahme in Ausschussfassung": {
+"ar": "اعتُمد بصيغة اللجنة",
+"en": "Adopted in committee version",
+"pl": "Przyjęcie w wersji komisji",
+"ru": "Принят в редакции комитета",
+"tr": "Komisyon metniyle kabul edildi",
+"uk": "Прийнято в редакції комітету"
+},
+"Ansatz sinkt von {x} ({a}) auf {y} ({b})": {
+"ar": "تنخفض المخصصات من {x} ({a}) إلى {y} ({b})",
+"en": "Budget falls from {x} ({a}) to {y} ({b})",
+"pl": "Środki spadają z {x} ({a}) do {y} ({b})",
+"ru": "Ассигнования снижаются с {x} ({a}) до {y} ({b})",
+"tr": "Ödenek {x} ({a}) düzeyinden {y} ({b}) düzeyine düşüyor",
+"uk": "Асигнування знижуються з {x} ({a}) до {y} ({b})"
+},
+"Anteil der Meldungen aus den letzten 6 Stunden": {
+"ar": "نسبة الأخبار من آخر 6 ساعات",
+"en": "Share of reports from the last 6 hours",
+"pl": "Udział wiadomości z ostatnich 6 godzin",
+"ru": "Доля сообщений за последние 6 часов",
+"tr": "Son 6 saatteki haberlerin payı",
+"uk": "Частка повідомлень за останні 6 годин"
+},
+"Antworten der Regierung": {
+"ar": "إجابات الحكومة",
+"en": "Government answers",
+"pl": "Odpowiedzi rządu",
+"ru": "Ответы правительства",
+"tr": "Hükümet yanıtları",
+"uk": "Відповіді уряду"
+},
+"Antworten der Regierung, Lobby, Geld": {
+"ar": "ردود الحكومة، الضغط، المال",
+"en": "Government answers, lobbying, money",
+"pl": "Odpowiedzi rządu, lobbing, pieniądze",
+"ru": "Ответы правительства, лобби, деньги",
+"tr": "Hükümet yanıtları, lobi, para",
+"uk": "Відповіді уряду, лобі, гроші"
+},
+"Antwortverhalten der Ministerien": {
+"ar": "سلوك الوزارات في الإجابة",
+"en": "How ministries answer",
+"pl": "Sposób odpowiadania ministerstw",
+"ru": "Как отвечают министерства",
+"tr": "Bakanlıkların yanıt davranışı",
+"uk": "Як відповідають міністерства"
+},
+"Arbeit & Soziales": {
+"ar": "العمل والشؤون الاجتماعية",
+"en": "Labour & social affairs",
+"pl": "Praca i sprawy społeczne",
+"ru": "Труд и социальная сфера",
+"tr": "Çalışma ve sosyal işler",
+"uk": "Праця і соціальна сфера"
+},
+"Arbeitsmarkt": {
+"ar": "سوق العمل",
+"en": "Labour market",
+"pl": "Rynek pracy",
+"ru": "Рынок труда",
+"tr": "İşgücü piyasası",
+"uk": "Ринок праці"
+},
+"Arzneimittel": {
+"ar": "الأدوية",
+"en": "Medicines",
+"pl": "Leki",
+"ru": "Лекарства",
+"tr": "İlaçlar",
+"uk": "Ліки"
+},
+"Asyl": {
+"ar": "اللجوء",
+"en": "Asylum",
+"pl": "Azyl",
+"ru": "Убежище",
+"tr": "İltica",
+"uk": "Притулок"
+},
+"Atomkraft & Kohle": {
+"ar": "الطاقة النووية والفحم",
+"en": "Nuclear & coal",
+"pl": "Atom i węgiel",
+"ru": "Атом и уголь",
+"tr": "Nükleer ve kömür",
+"uk": "Атом і вугілля"
+},
+"Auf dem Weg": {
+"ar": "قيد الإعداد",
+"en": "In progress",
+"pl": "W toku",
+"ru": "В работе",
+"tr": "Yolda",
+"uk": "У роботі"
+},
+"Auf dem Weg ({n})": {
+"ar": "قيد الإعداد ({n})",
+"en": "In progress ({n})",
+"pl": "W toku ({n})",
+"ru": "В процессе ({n})",
+"tr": "Süreçte ({n})",
+"uk": "У процесі ({n})"
+},
+"Auf der eigenen Seite einbinden": {
+"ar": "تضمين في موقعك",
+"en": "Embed on your own site",
+"pl": "Osadź na własnej stronie",
+"ru": "Встроить на свой сайт",
+"tr": "Kendi sitenize yerleştirin",
+"uk": "Вбудувати на свій сайт"
+},
+"Aus Ihrem Bundesland": {
+"ar": "من ولايتك",
+"en": "From your state",
+"pl": "Z Twojego landu",
+"ru": "Из вашей земли",
+"tr": "Eyaletinizden",
+"uk": "З вашої землі"
+},
+"Aus den Wahlprogrammen 2025.": {
+"ar": "من البرامج الانتخابية لعام 2025.",
+"en": "From the 2025 election manifestos.",
+"pl": "Z programów wyborczych 2025.",
+"ru": "Из предвыборных программ 2025 года.",
+"tr": "2025 seçim programlarından.",
+"uk": "З виборчих програм 2025 року."
+},
+"Ausland": {
+"ar": "العالم",
+"en": "World",
+"pl": "Świat",
+"ru": "В мире",
+"tr": "Dünya",
+"uk": "Світ"
+},
+"Ausprobieren": {
+"ar": "جرّب",
+"en": "Try it",
+"pl": "Wypróbuj",
+"ru": "Попробовать",
+"tr": "Dene",
+"uk": "Спробувати"
+},
+"Aussage zur Prüfung vorschlagen": {
+"ar": "اقترح تصريحًا للتدقيق",
+"en": "Suggest a statement for checking",
+"pl": "Zaproponuj wypowiedź do weryfikacji",
+"ru": "Предложить высказывание для проверки",
+"tr": "Kontrol için bir açıklama öner",
+"uk": "Запропонувати висловлювання для перевірки"
+},
+"Aussagen": {
+"ar": "التصريحات",
+"en": "Statements",
+"pl": "Wypowiedzi",
+"ru": "Высказывания",
+"tr": "Açıklamalar",
+"uk": "Висловлювання"
+},
+"Aussagen aus der Politik": {
+"ar": "تصريحات سياسيين",
+"en": "statements by politicians",
+"pl": "wypowiedzi polityków",
+"ru": "заявлений политиков",
+"tr": "siyasetçi açıklaması",
+"uk": "заяв політиків"
+},
+"Aussagen mit Quelle geprüft": {
+"ar": "تصريحات مُدققة بالمصادر",
+"en": "Statements checked against sources",
+"pl": "Wypowiedzi sprawdzone ze źródłami",
+"ru": "Высказывания, проверенные по источникам",
+"tr": "Kaynaklarla kontrol edilen açıklamalar",
+"uk": "Висловлювання, перевірені за джерелами"
+},
+"Aussagen und Handeln nebeneinander, mit Quelle. Wertfrei, ohne Aussage über Gründe.": {
+"ar": "التصريحات والأفعال جنبًا إلى جنب، مع المصادر. بحياد ودون حكم على الدوافع.",
+"en": "Statements and actions side by side, with sources. Neutral, without claims about motives.",
+"pl": "Wypowiedzi i działania obok siebie, ze źródłami. Neutralnie, bez ocen motywów.",
+"ru": "Высказывания и действия рядом, с источниками. Нейтрально, без суждений о причинах.",
+"tr": "Açıklamalar ve eylemler yan yana, kaynaklarıyla. Tarafsız, gerekçeler hakkında yorum yok.",
+"uk": "Висловлювання і дії поруч, з джерелами. Нейтрально, без суджень про причини."
+},
+"Aussagen, die sich auf eine Quelle berufen, werden an dieser Quelle geprüft. Gleiche Regeln für alle Parteien.": {
+"ar": "التصريحات التي تستند إلى مصدر تُدقَّق مقابل ذلك المصدر. القواعد نفسها لكل الأحزاب.",
+"en": "Statements that cite a source are checked against that source. The same rules for all parties.",
+"pl": "Wypowiedzi powołujące się na źródło są sprawdzane na podstawie tego źródła. Te same zasady dla wszystkich partii.",
+"ru": "Высказывания со ссылкой на источник проверяются по этому источнику. Одинаковые правила для всех партий.",
+"tr": "Bir kaynağa dayanan açıklamalar o kaynakla karşılaştırılarak kontrol edilir. Tüm partiler için aynı kurallar.",
+"uk": "Висловлювання з посиланням на джерело перевіряються за цим джерелом. Однакові правила для всіх партій."
+},
+"Auto & Antriebe": {
+"ar": "السيارات وأنظمة الدفع",
+"en": "Cars & drive systems",
+"pl": "Samochody i napędy",
+"ru": "Автомобили и приводы",
+"tr": "Otomobil ve tahrik",
+"uk": "Автомобілі та приводи"
+},
+"Automatisch": {
+"ar": "تلقائي",
+"en": "Automatic",
+"pl": "Automatycznie",
+"ru": "Авто",
+"tr": "Otomatik",
+"uk": "Авто"
+},
+"Automatisch mit KI erstellt und durch feste Regeln geprüft": {
+"ar": "أُنشئ تلقائيًا بالذكاء الاصطناعي وفُحص بقواعد ثابتة",
+"en": "Created automatically with AI and checked by fixed rules",
+"pl": "Utworzone automatycznie przez AI i sprawdzone stałymi regułami",
+"ru": "Создано автоматически с помощью ИИ и проверено по строгим правилам",
+"tr": "Yapay zekâ ile otomatik oluşturuldu, sabit kurallarla denetlendi",
+"uk": "Створено автоматично за допомогою ШІ та перевірено за чіткими правилами"
+},
+"Außenpolitik": {
+"ar": "السياسة الخارجية",
+"en": "Foreign policy",
+"pl": "Polityka zagraniczna",
+"ru": "Внешняя политика",
+"tr": "Dış politika",
+"uk": "Зовнішня політика"
+},
+"Außenpolitik & Europa": {
+"ar": "السياسة الخارجية وأوروبا",
+"en": "Foreign policy & Europe",
+"pl": "Polityka zagraniczna i Europa",
+"ru": "Внешняя политика и Европа",
+"tr": "Dış politika ve Avrupa",
+"uk": "Зовнішня політика і Європа"
+},
+"Außerdem wichtig": {
+"ar": "مهم أيضًا",
+"en": "Also important",
+"pl": "Również ważne",
+"ru": "Также важно",
+"tr": "Ayrıca önemli",
+"uk": "Також важливо"
+},
+"Bahn": {
+"ar": "السكك الحديدية",
+"en": "Rail",
+"pl": "Kolej",
+"ru": "Железная дорога",
+"tr": "Demiryolu",
+"uk": "Залізниця"
+},
+"Balken: Aktivität der letzten 14 Tage aus Nachrichten, Aussagen im Bundestag und laufenden Gesetzen.": {
+"ar": "الأشرطة: النشاط خلال آخر 14 يومًا من الأخبار والتصريحات في البوندستاغ ومشاريع القوانين الجارية.",
+"en": "Bars: activity over the last 14 days from news, statements in the Bundestag and ongoing bills.",
+"pl": "Paski: aktywność z ostatnich 14 dni – wiadomości, wypowiedzi w Bundestagu i trwające ustawy.",
+"ru": "Полосы: активность за 14 дней — новости, заявления в бундестаге и текущие законопроекты.",
+"tr": "Çubuklar: son 14 gündeki haberler, Federal Meclis'teki açıklamalar ve süren yasalardan oluşan hareketlilik.",
+"uk": "Смуги: активність за 14 днів — новини, заяви в бундестазі та поточні законопроєкти."
+},
+"Beantwortet": {
+"ar": "تمت الإجابة",
+"en": "Answered",
+"pl": "Udzielono odpowiedzi",
+"ru": "Ответ дан",
+"tr": "Yanıtlandı",
+"uk": "Відповідь надано"
+},
+"Begriffe": {
+"ar": "المصطلحات",
+"en": "Terms",
+"pl": "Pojęcia",
+"ru": "Термины",
+"tr": "Terimler",
+"uk": "Терміни"
+},
+"Begründung": {
+"ar": "التعليل",
+"en": "Reasoning",
+"pl": "Uzasadnienie",
+"ru": "Обоснование",
+"tr": "Gerekçe",
+"uk": "Обґрунтування"
+},
+"Bei technischen Fehlern werden Browser, Bildschirmgröße und Datenstand mitgeschickt, sonst nichts.": {
+"ar": "في الأخطاء التقنية يُرسل المتصفح وحجم الشاشة وتاريخ البيانات فقط، لا شيء غير ذلك.",
+"en": "For technical errors, the browser, screen size and data version are sent along, nothing else.",
+"pl": "Przy błędach technicznych wysyłane są przeglądarka, rozmiar ekranu i stan danych, nic więcej.",
+"ru": "При технических ошибках отправляются браузер, размер экрана и версия данных, больше ничего.",
+"tr": "Teknik hatalarda tarayıcı, ekran boyutu ve veri tarihi gönderilir, başka bir şey gönderilmez.",
+"uk": "У разі технічних помилок надсилаються браузер, розмір екрана і версія даних, більше нічого."
+},
+"Belegstufen": {
+"ar": "مستويات الإثبات",
+"en": "Evidence levels",
+"pl": "Poziomy dowodów",
+"ru": "Уровни доказанности",
+"tr": "Kanıt düzeyleri",
+"uk": "Рівні доказовості"
+},
+"Belegte Gegenüberstellungen aus Reden, Abstimmungen und offengelegten Angaben – ohne Wertung. Gleiche Regeln für alle.": {
+"ar": "مقارنات موثقة من الخطابات والتصويتات والبيانات المُفصح عنها – دون تقييم. القواعد نفسها للجميع.",
+"en": "Documented comparisons from speeches, votes and disclosed information – without judgement. The same rules for everyone.",
+"pl": "Udokumentowane zestawienia z przemówień, głosowań i ujawnionych danych – bez ocen. Te same zasady dla wszystkich.",
+"ru": "Подтверждённые сопоставления из речей, голосований и раскрытых данных – без оценок. Одинаковые правила для всех.",
+"tr": "Konuşmalar, oylamalar ve açıklanan bilgilerden belgelenmiş karşılaştırmalar – yorum katmadan. Herkes için aynı kurallar.",
+"uk": "Підтверджені зіставлення з промов, голосувань і розкритих даних – без оцінок. Однакові правила для всіх."
+},
+"Berichtet haben": {
+"ar": "نقل الخبر",
+"en": "Reported by",
+"pl": "Informowali",
+"ru": "Сообщили",
+"tr": "Haber verenler",
+"uk": "Повідомили"
+},
+"Berufsbildung": {
+"ar": "التدريب المهني",
+"en": "Vocational training",
+"pl": "Kształcenie zawodowe",
+"ru": "Профобразование",
+"tr": "Mesleki eğitim",
+"uk": "Професійна освіта"
+},
+"Beschlussempfehlung liegt vor": {
+"ar": "توصية اللجنة متاحة",
+"en": "Committee recommendation available",
+"pl": "Jest zalecenie komisji",
+"ru": "Есть рекомендация комитета",
+"tr": "Komisyon tavsiyesi mevcut",
+"uk": "Є рекомендація комітету"
+},
+"Beschreibung": {
+"ar": "الوصف",
+"en": "Description",
+"pl": "Opis",
+"ru": "Описание",
+"tr": "Açıklama",
+"uk": "Опис"
+},
+"Beteiligt an aktuellen Ereignissen": {
+"ar": "مشارك في الأحداث الجارية",
+"en": "Involved in current events",
+"pl": "Udział w bieżących wydarzeniach",
+"ru": "Участие в текущих событиях",
+"tr": "Güncel olaylarda yer alıyor",
+"uk": "Участь у поточних подіях"
+},
+"Beteiligte Politiker": {
+"ar": "السياسيون المعنيون",
+"en": "Politicians involved",
+"pl": "Zaangażowani politycy",
+"ru": "Участвующие политики",
+"tr": "İlgili siyasetçiler",
+"uk": "Залучені політики"
+},
+"Betrifft:": {
+"ar": "يتعلق بـ:",
+"en": "Concerns:",
+"pl": "Dotyczy:",
+"ru": "Касается:",
+"tr": "İlgili:",
+"uk": "Стосується:"
+},
+"Bezug zu Bundestag, Abstimmungen, Koalitionszusagen, Aussagen von Politikern": {
+"ar": "الصلة بالبوندستاغ والتصويتات ووعود الائتلاف وتصريحات السياسيين",
+"en": "Link to the Bundestag, votes, coalition pledges, statements by politicians",
+"pl": "Związek z Bundestagiem, głosowaniami, obietnicami koalicji, wypowiedziami polityków",
+"ru": "Связь с бундестагом, голосованиями, обещаниями коалиции, высказываниями политиков",
+"tr": "Federal Meclis, oylamalar, koalisyon vaatleri ve siyasetçi açıklamalarıyla bağlantı",
+"uk": "Зв'язок з бундестагом, голосуваннями, обіцянками коаліції, висловлюваннями політиків"
+},
+"Bildung & Forschung": {
+"ar": "التعليم والبحث",
+"en": "Education & research",
+"pl": "Edukacja i badania",
+"ru": "Образование и наука",
+"tr": "Eğitim ve araştırma",
+"uk": "Освіта і дослідження"
+},
+"Bitte Ort oder Postleitzahl eingeben.": {
+"ar": "يرجى إدخال المدينة أو الرمز البريدي.",
+"en": "Please enter a town or postcode.",
+"pl": "Wpisz miejscowość lub kod pocztowy.",
+"ru": "Введите город или индекс.",
+"tr": "Lütfen yer veya posta kodu girin.",
+"uk": "Введіть місто або індекс."
+},
+"Breitband & Mobilfunk": {
+"ar": "النطاق العريض والاتصالات المتنقلة",
+"en": "Broadband & mobile",
+"pl": "Internet i sieć komórkowa",
+"ru": "Интернет и мобильная связь",
+"tr": "Genişbant ve mobil",
+"uk": "Інтернет і мобільний зв'язок"
+},
+"Bundeshaushalt": {
+"ar": "الميزانية الاتحادية",
+"en": "Federal budget",
+"pl": "Budżet federalny",
+"ru": "Федеральный бюджет",
+"tr": "Federal bütçe",
+"uk": "Федеральний бюджет"
+},
+"Bundesrat": {
+"ar": "البوندسرات",
+"en": "Bundesrat",
+"pl": "Bundesrat",
+"ru": "Бундесрат",
+"tr": "Federal Konsey",
+"uk": "Бундесрат"
+},
+"Bundesrat hat Vermittlungsausschuss nicht angerufen": {
+"ar": "لم يلجأ البوندسرات إلى لجنة الوساطة",
+"en": "Bundesrat did not call the mediation committee",
+"pl": "Bundesrat nie zwołał komisji pojednawczej",
+"ru": "Бундесрат не созвал согласительный комитет",
+"tr": "Federal Konsey arabulucu komiteye başvurmadı",
+"uk": "Бундесрат не скликав погоджувальний комітет"
+},
+"Bundesrat hat Zustimmung versagt": {
+"ar": "رفض البوندسرات الموافقة",
+"en": "Bundesrat refused consent",
+"pl": "Bundesrat odmówił zgody",
+"ru": "Бундесрат отказал в согласии",
+"tr": "Federal Konsey onay vermedi",
+"uk": "Бундесрат відмовив у згоді"
+},
+"Bundesrat hat zugestimmt": {
+"ar": "وافق البوندسرات",
+"en": "Bundesrat consented",
+"pl": "Bundesrat wyraził zgodę",
+"ru": "Бундесрат одобрил",
+"tr": "Federal Konsey onayladı",
+"uk": "Бундесрат схвалив"
+},
+"Bundesrat {x}: {y}": {
+"ar": "البوندسرات {x}: {y}",
+"en": "Bundesrat {x}: {y}",
+"pl": "Bundesrat {x}: {y}",
+"ru": "Бундесрат {x}: {y}",
+"tr": "Federal Konsey {x}: {y}",
+"uk": "Бундесрат {x}: {y}"
+},
+"Bundestag": {
+"ar": "البوندستاغ",
+"en": "Bundestag",
+"pl": "Bundestag",
+"ru": "Бундестаг",
+"tr": "Federal Meclis",
+"uk": "Бундестаг"
+},
+"Bundestag {x}: {y}": {
+"ar": "البوندستاغ {x}: {y}",
+"en": "Bundestag {x}: {y}",
+"pl": "Bundestag {x}: {y}",
+"ru": "Бундестаг {x}: {y}",
+"tr": "Federal Meclis {x}: {y}",
+"uk": "Бундестаг {x}: {y}"
+},
+"Bundeswehr": {
+"ar": "الجيش الألماني",
+"en": "Armed forces",
+"pl": "Bundeswehra",
+"ru": "Бундесвер",
+"tr": "Silahlı Kuvvetler",
+"uk": "Бундесвер"
+},
+"Bus & Nahverkehr": {
+"ar": "الحافلات والنقل المحلي",
+"en": "Bus & local transport",
+"pl": "Autobusy i komunikacja lokalna",
+"ru": "Автобусы и общественный транспорт",
+"tr": "Otobüs ve toplu taşıma",
+"uk": "Автобуси і громадський транспорт"
+},
+"Cybersicherheit": {
+"ar": "الأمن السيبراني",
+"en": "Cyber security",
+"pl": "Cyberbezpieczeństwo",
+"ru": "Кибербезопасность",
+"tr": "Siber güvenlik",
+"uk": "Кібербезпека"
+},
+"Danke! Deine Rückmeldung ist angekommen.": {
+"ar": "شكرًا! وصلت ملاحظاتك.",
+"en": "Thank you! Your feedback has arrived.",
+"pl": "Dziękujemy! Twoja opinia dotarła.",
+"ru": "Спасибо! Ваш отзыв получен.",
+"tr": "Teşekkürler! Geri bildiriminiz ulaştı.",
+"uk": "Дякуємо! Ваш відгук отримано."
+},
+"Darstellung": {
+"ar": "المظهر",
+"en": "Appearance",
+"pl": "Wygląd",
+"ru": "Оформление",
+"tr": "Görünüm",
+"uk": "Вигляд"
+},
+"Datenschutz": {
+"ar": "حماية البيانات",
+"en": "Data protection",
+"pl": "Ochrona danych",
+"ru": "Защита данных",
+"tr": "Veri koruma",
+"uk": "Захист даних"
+},
+"Datenstand:": {
+"ar": "تاريخ البيانات:",
+"en": "Data as of:",
+"pl": "Stan danych:",
+"ru": "Данные на:",
+"tr": "Veri tarihi:",
+"uk": "Дані станом на:"
+},
+"Dazu {n} Einträge von früheren Mitarbeitern in Abgeordnetenbüros oder Ministerien; zum Schutz dieser Personen hier ohne Namen.": {
+"ar": "إضافة إلى {n} إدخالًا لموظفين سابقين في مكاتب النواب أو الوزارات؛ دون أسماء لحماية هؤلاء الأشخاص.",
+"en": "In addition, {n} entries of former staff in MPs' offices or ministries; shown without names to protect these people.",
+"pl": "Do tego {n} wpisów dawnych pracowników biur poselskich lub ministerstw; bez nazwisk, aby chronić te osoby.",
+"ru": "Кроме того, {n} записей о бывших сотрудниках депутатских бюро или министерств; без имён, чтобы защитить этих людей.",
+"tr": "Ayrıca milletvekili bürolarında veya bakanlıklarda çalışmış eski personele ait {n} kayıt; bu kişileri korumak için isimsiz.",
+"uk": "Крім того, {n} записів про колишніх працівників депутатських бюро або міністерств; без імен, щоб захистити цих людей."
+},
+"Deine Abgeordneten": {
+"ar": "نوابك",
+"en": "Your MPs",
+"pl": "Twoi posłowie",
+"ru": "Ваши депутаты",
+"tr": "Milletvekilleriniz",
+"uk": "Ваші депутати"
+},
+"Dem Bundesrat zugeleitet - Noch nicht beraten": {
+"ar": "أُحيل إلى البوندسرات – لم يُناقش بعد",
+"en": "Sent to the Bundesrat – not yet debated",
+"pl": "Przekazano do Bundesratu – jeszcze nie rozpatrzono",
+"ru": "Направлено в бундесрат – ещё не рассмотрено",
+"tr": "Federal Konsey'e iletildi – henüz görüşülmedi",
+"uk": "Направлено до бундесрату – ще не розглянуто"
+},
+"Dem Bundestag zugeleitet - Noch nicht beraten": {
+"ar": "أُحيل إلى البوندستاغ – لم يُناقش بعد",
+"en": "Sent to the Bundestag – not yet debated",
+"pl": "Przekazano do Bundestagu – jeszcze nie rozpatrzono",
+"ru": "Направлено в бундестаг – ещё не рассмотрено",
+"tr": "Federal Meclis'e iletildi – henüz görüşülmedi",
+"uk": "Направлено до бундестагу – ще не розглянуто"
+},
+"Den Ausschüssen zugewiesen": {
+"ar": "أُحيل إلى اللجان",
+"en": "Referred to committees",
+"pl": "Skierowano do komisji",
+"ru": "Передано в комитеты",
+"tr": "Komisyonlara havale edildi",
+"uk": "Передано до комітетів"
+},
+"Der Ort wird nur auf diesem Gerät gespeichert, auch für „Meine Abgeordneten“.": {
+"ar": "يُحفظ المكان على هذا الجهاز فقط، وكذلك لـ«نوابي».",
+"en": "The town is stored only on this device, also for “My MPs”.",
+"pl": "Miejscowość jest zapisywana tylko na tym urządzeniu, także dla „Moich posłów”.",
+"ru": "Город сохраняется только на этом устройстве, в том числе для «Моих депутатов».",
+"tr": "Yer yalnızca bu cihazda saklanır, “Milletvekillerim” için de.",
+"uk": "Місто зберігається лише на цьому пристрої, також для «Моїх депутатів»."
+},
+"Der Stand richtet sich nach Gesetzgebung (DIP), Haushalt und amtlichen Zahlen.": {
+"ar": "تستند الحالة إلى التشريع (DIP) والميزانية والأرقام الرسمية.",
+"en": "The status is based on legislation (DIP), the budget and official figures.",
+"pl": "Stan opiera się na legislacji (DIP), budżecie i danych urzędowych.",
+"ru": "Статус основан на законодательстве (DIP), бюджете и официальных данных.",
+"tr": "Durum, yasama (DIP), bütçe ve resmî rakamlara dayanır.",
+"uk": "Статус ґрунтується на законодавстві (DIP), бюджеті та офіційних даних."
+},
+"Der Titel oben ist neutral formuliert (KI). Original bei den Medien:": {
+"ar": "صيغ العنوان أعلاه بحياد (ذكاء اصطناعي). الأصل لدى وسائل الإعلام:",
+"en": "The headline above is worded neutrally (AI). Original from the media:",
+"pl": "Tytuł powyżej jest sformułowany neutralnie (AI). Oryginał w mediach:",
+"ru": "Заголовок выше сформулирован нейтрально (ИИ). Оригинал в СМИ:",
+"tr": "Yukarıdaki başlık tarafsız yazılmıştır (yapay zekâ). Medyadaki orijinal:",
+"uk": "Заголовок вище сформульовано нейтрально (ШІ). Оригінал у ЗМІ:"
+},
+"Die Einteilung ist grob und dient nur dazu, zu erkennen, ob ein Thema von mehreren Seiten aufgegriffen wird. Sie ist kein Urteil über ein Medium.": {
+"ar": "التقسيم تقريبي ويهدف فقط إلى معرفة ما إذا كان موضوع ما يُتناول من عدة جهات. وهو ليس حكمًا على أي وسيلة إعلام.",
+"en": "The grouping is rough and only serves to see whether a topic is taken up from several sides. It is not a judgement on any outlet.",
+"pl": "Podział jest zgrubny i służy tylko temu, by zobaczyć, czy temat podejmują różne strony. Nie jest oceną żadnego medium.",
+"ru": "Деление грубое и служит лишь для того, чтобы видеть, подхватывают ли тему разные стороны. Это не оценка СМИ.",
+"tr": "Gruplama kabadır ve yalnızca bir konunun birden fazla taraftan ele alınıp alınmadığını görmeye yarar. Herhangi bir medya kuruluşu hakkında yargı değildir.",
+"uk": "Поділ грубий і слугує лише тому, щоб бачити, чи підхоплюють тему різні сторони. Це не оцінка ЗМІ."
+},
+"Die Quelle gibt die Richtung her, die Aussage übertreibt.": {
+"ar": "المصدر يشير إلى هذا الاتجاه، لكن التصريح يبالغ.",
+"en": "The source points in that direction, the statement exaggerates.",
+"pl": "Źródło wskazuje ten kierunek, wypowiedź przesadza.",
+"ru": "Источник указывает в эту сторону, высказывание преувеличивает.",
+"tr": "Kaynak bu yönü destekliyor, ifade abartıyor.",
+"uk": "Джерело вказує в цей бік, висловлювання перебільшує."
+},
+"Die Quelle widerspricht der Aussage.": {
+"ar": "المصدر يناقض التصريح.",
+"en": "The source contradicts the statement.",
+"pl": "Źródło przeczy wypowiedzi.",
+"ru": "Источник противоречит высказыванию.",
+"tr": "Kaynak ifadeyle çelişiyor.",
+"uk": "Джерело суперечить висловлюванню."
+},
+"Die Quelle, auf die sich die Aussage beruft, war nicht zu finden.": {
+"ar": "تعذّر العثور على المصدر الذي يستند إليه التصريح.",
+"en": "The source the statement refers to could not be found.",
+"pl": "Nie znaleziono źródła, na które powołuje się wypowiedź.",
+"ru": "Источник, на который ссылается высказывание, не найден.",
+"tr": "İfadenin dayandığı kaynak bulunamadı.",
+"uk": "Джерело, на яке посилається висловлювання, не знайдено."
+},
+"Die Ressorts (Politik, Ausland, Wirtschaft & Finanzen, Kultur, Wissen) folgen demselben Prinzip mit den Meldungen aus den Ressort-Feeds der Medien. Bei Kultur und Wissen genügt ein Medium, weil Feuilleton-Stücke meist Einzelstücke sind. Der Lokalteil zeigt die Regionalmeldungen des Bundeslands zu deinem Ort; statt der Zahl der Medien zählt dort die Zahl der Meldungen, und was deinen Ort oder Kreis nennt, steht oben. Der Wochenüberblick fasst die Themen der letzten sieben Tage zusammen; statt der Aktualität zählt dort, an wie vielen Tagen berichtet wurde.": {
+"ar": "تتبع الأقسام (السياسة، العالم، الاقتصاد والمالية، الثقافة، العلوم) المبدأ نفسه بالاعتماد على خلاصات أقسام وسائل الإعلام. في الثقافة والعلوم تكفي وسيلة إعلام واحدة، لأن المقالات الثقافية غالبًا قطع منفردة. يعرض القسم المحلي الأخبار الإقليمية لولاية مكانك؛ وهناك يُحتسب عدد الأخبار بدل عدد وسائل الإعلام، وما يذكر مكانك أو دائرتك يأتي في الأعلى. يلخص الملخص الأسبوعي مواضيع الأيام السبعة الأخيرة؛ وهناك يُحتسب عدد الأيام التي نُشر فيها الخبر بدل الحداثة.",
+"en": "The sections (Politics, World, Economy & finance, Culture, Science) follow the same principle using the outlets' section feeds. For Culture and Science one outlet is enough, because arts pieces are usually one-offs. The local section shows regional news from the state of your town; there the number of reports counts instead of the number of outlets, and anything naming your town or district is at the top. The weekly overview summarises the topics of the last seven days; there, instead of recency, what counts is on how many days something was reported.",
+"pl": "Działy (Polityka, Świat, Gospodarka i finanse, Kultura, Nauka) działają według tej samej zasady na podstawie kanałów działowych mediów. W kulturze i nauce wystarczy jedno medium, bo teksty kulturalne to zwykle pojedyncze materiały. Dział lokalny pokazuje wiadomości regionalne z landu Twojej miejscowości; liczy się tam liczba wiadomości zamiast liczby mediów, a to, co wymienia Twoją miejscowość lub powiat, jest na górze. Przegląd tygodnia podsumowuje tematy z ostatnich siedmiu dni; zamiast aktualności liczy się tam, przez ile dni informowano.",
+"ru": "Рубрики (Политика, В мире, Экономика и финансы, Культура, Наука) следуют тому же принципу по рубричным лентам СМИ. Для культуры и науки достаточно одного издания, так как материалы о культуре обычно единичны. Местный раздел показывает региональные новости земли вашего города; там важнее число сообщений, а не число СМИ, и то, что называет ваш город или район, стоит вверху. Недельный обзор подводит итоги тем за последние семь дней; там вместо свежести важно, сколько дней о теме сообщали.",
+"tr": "Bölümler (Siyaset, Dünya, Ekonomi ve finans, Kültür, Bilim) medyanın bölüm beslemeleriyle aynı ilkeyi izler. Kültür ve Bilimde tek bir medya kuruluşu yeterlidir, çünkü kültür yazıları çoğunlukla tekil parçalardır. Yerel bölüm, yerinizin bulunduğu eyaletin bölgesel haberlerini gösterir; orada medya sayısı yerine haber sayısı önemlidir ve yerinizi veya ilçenizi anan haberler en üsttedir. Haftalık özet son yedi günün konularını özetler; orada güncellik yerine kaç gün haber yapıldığı önemlidir.",
+"uk": "Рубрики (Політика, Світ, Економіка і фінанси, Культура, Наука) працюють за тим самим принципом на основі рубрикових стрічок ЗМІ. Для культури й науки достатньо одного видання, бо матеріали про культуру зазвичай поодинокі. Місцевий розділ показує регіональні новини землі вашого міста; там важить кількість повідомлень, а не кількість ЗМІ, і те, що згадує ваше місто чи район, стоїть угорі. Тижневий огляд підсумовує теми останніх семи днів; там замість свіжості важить, скільки днів про тему повідомляли."
+},
+"Die Titelseite": {
+"ar": "الصفحة الأولى",
+"en": "The front page",
+"pl": "Strona główna",
+"ru": "Главная страница",
+"tr": "Ana sayfa",
+"uk": "Головна сторінка"
+},
+"Die Woche:": {
+"ar": "الأسبوع:",
+"en": "The week:",
+"pl": "Tydzień:",
+"ru": "Неделя:",
+"tr": "Hafta:",
+"uk": "Тиждень:"
+},
+"Die genannte Quelle stützt die Aussage.": {
+"ar": "المصدر المذكور يدعم التصريح.",
+"en": "The cited source supports the statement.",
+"pl": "Podane źródło potwierdza wypowiedź.",
+"ru": "Указанный источник подтверждает высказывание.",
+"tr": "Belirtilen kaynak ifadeyi destekliyor.",
+"uk": "Указане джерело підтверджує висловлювання."
+},
+"Diese Seite gibt es nur auf Deutsch; rechtlich maßgeblich ist die deutsche Fassung.": {
+"ar": "هذه الصفحة متاحة بالألمانية فقط؛ والنسخة الألمانية هي الملزمة قانونيًا.",
+"en": "This page is only available in German; the German version is legally binding.",
+"pl": "Ta strona jest dostępna tylko po niemiecku; prawnie wiążąca jest wersja niemiecka.",
+"ru": "Эта страница есть только на немецком; юридически обязательна немецкая версия.",
+"tr": "Bu sayfa yalnızca Almanca mevcuttur; hukuken bağlayıcı olan Almanca metindir.",
+"uk": "Ця сторінка доступна лише німецькою; юридично обов'язковою є німецька версія."
+},
+"Digitale Verwaltung": {
+"ar": "الإدارة الرقمية",
+"en": "Digital administration",
+"pl": "Cyfrowa administracja",
+"ru": "Цифровое управление",
+"tr": "Dijital idare",
+"uk": "Цифрове адміністрування"
+},
+"Digitales": {
+"ar": "الشؤون الرقمية",
+"en": "Digital affairs",
+"pl": "Cyfryzacja",
+"ru": "Цифровизация",
+"tr": "Dijital",
+"uk": "Цифровізація"
+},
+"Direktmandat": {
+"ar": "مقعد مباشر",
+"en": "Direct mandate",
+"pl": "Mandat bezpośredni",
+"ru": "Прямой мандат",
+"tr": "Doğrudan seçilmiş",
+"uk": "Прямий мандат"
+},
+"Drehtür": {
+"ar": "الباب الدوّار",
+"en": "Revolving door",
+"pl": "Drzwi obrotowe",
+"ru": "Вращающаяся дверь",
+"tr": "Döner kapı",
+"uk": "Обертові двері"
+},
+"Drehtür: von Politik und Verwaltung in die Lobbyarbeit": {
+"ar": "الباب الدوّار: من السياسة والإدارة إلى الضغط",
+"en": "Revolving door: from politics and administration into lobbying",
+"pl": "Drzwi obrotowe: z polityki i administracji do lobbingu",
+"ru": "Вращающаяся дверь: из политики и администрации в лоббизм",
+"tr": "Döner kapı: siyaset ve yönetimden lobiciliğe",
+"uk": "Обертові двері: з політики та адміністрації в лобізм"
+},
+"Drogenpolitik & Prävention": {
+"ar": "سياسة المخدرات والوقاية",
+"en": "Drug policy & prevention",
+"pl": "Polityka narkotykowa i profilaktyka",
+"ru": "Наркополитика и профилактика",
+"tr": "Uyuşturucu politikası ve önleme",
+"uk": "Наркополітика і профілактика"
+},
+"Dunkel": {
+"ar": "داكن",
+"en": "Dark",
+"pl": "Ciemny",
+"ru": "Тёмная",
+"tr": "Koyu",
+"uk": "Темна"
+},
+"E-Mail für Rückfragen": {
+"ar": "البريد الإلكتروني للاستفسارات",
+"en": "Email for questions",
+"pl": "E-mail do pytań",
+"ru": "Эл. почта для вопросов",
+"tr": "Sorular için e-posta",
+"uk": "Ел. пошта для запитань"
+},
+"Eigener, neutraler Titel (KI). Hier die Originale der Medien.": {
+"ar": "عنوان محايد خاص بنا (ذكاء اصطناعي). هنا الأصول لدى وسائل الإعلام.",
+"en": "Our own neutral headline (AI). Here are the media originals.",
+"pl": "Własny, neutralny tytuł (AI). Tu oryginały z mediów.",
+"ru": "Собственный нейтральный заголовок (ИИ). Здесь оригиналы СМИ.",
+"tr": "Kendi tarafsız başlığımız (yapay zekâ). Medyadaki orijinaller burada.",
+"uk": "Власний нейтральний заголовок (ШІ). Тут оригінали ЗМІ."
+},
+"Einbringung abgelehnt": {
+"ar": "رُفض التقديم",
+"en": "Introduction rejected",
+"pl": "Odrzucono wniesienie",
+"ru": "Внесение отклонено",
+"tr": "Sunulması reddedildi",
+"uk": "Внесення відхилено"
+},
+"Einbringung beschlossen": {
+"ar": "تقرر التقديم",
+"en": "Introduction approved",
+"pl": "Postanowiono wnieść",
+"ru": "Решено внести",
+"tr": "Sunulmasına karar verildi",
+"uk": "Вирішено внести"
+},
+"Eine Angabe stimmt nicht: falsches Zitat, falsche Zuordnung, falsche Einordnung oder veralteter Stand.": {
+"ar": "معلومة غير صحيحة: اقتباس خاطئ، أو نسبة خاطئة، أو تقييم خاطئ، أو حالة قديمة.",
+"en": "Something is wrong: incorrect quote, wrong attribution, wrong assessment or outdated status.",
+"pl": "Coś się nie zgadza: błędny cytat, błędne przypisanie, błędna ocena lub nieaktualny stan.",
+"ru": "Что-то неверно: неправильная цитата, неверная привязка, неверная оценка или устаревший статус.",
+"tr": "Bir bilgi doğru değil: yanlış alıntı, yanlış atıf, yanlış değerlendirme veya eski durum.",
+"uk": "Щось неправильно: хибна цитата, хибна прив'язка, хибна оцінка або застарілий статус."
+},
+"Eine Idee, was fehlt oder besser sein könnte.": {
+"ar": "فكرة عمّا ينقص أو ما يمكن تحسينه.",
+"en": "An idea of what is missing or could be better.",
+"pl": "Pomysł, czego brakuje lub co mogłoby być lepsze.",
+"ru": "Идея, чего не хватает или что можно улучшить.",
+"tr": "Eksik olan veya daha iyi olabilecek bir şey için fikir.",
+"uk": "Ідея, чого бракує або що можна покращити."
+},
+"Eine Organisation hat an eine Partei gespendet (Rechenschaftsberichte, Bundestag) und meldet im Lobbyregister Interessenvertretung zu einem Gesetz, über das der Bundestag abgestimmt hat. Zur Einordnung, ohne Aussage über Ursache und Wirkung.": {
+"ar": "تبرعت منظمة لحزب (تقارير المساءلة، البوندستاغ) وتُبلغ في سجل جماعات الضغط عن نشاط ضغط بشأن قانون صوّت عليه البوندستاغ. للتوضيح، دون حكم على السبب والنتيجة.",
+"en": "An organisation donated to a party (financial statements, Bundestag) and registers lobbying on a law the Bundestag voted on. For context, without any claim about cause and effect.",
+"pl": "Organizacja przekazała darowiznę partii (sprawozdania finansowe, Bundestag) i zgłasza w rejestrze lobbystów lobbing w sprawie ustawy, nad którą głosował Bundestag. Dla kontekstu, bez twierdzeń o przyczynie i skutku.",
+"ru": "Организация сделала пожертвование партии (финансовые отчёты, бундестаг) и заявляет в реестре лоббистов о лоббировании закона, по которому голосовал бундестаг. Для контекста, без утверждений о причине и следствии.",
+"tr": "Bir kuruluş bir partiye bağış yaptı (hesap raporları, Federal Meclis) ve lobi sicilinde Federal Meclisin oyladığı bir yasa için çıkar temsili bildiriyor. Bağlam için; neden-sonuç hakkında bir iddia yok.",
+"uk": "Організація зробила пожертву партії (фінансові звіти, бундестаг) і заявляє в реєстрі лобістів про лобіювання закону, за який голосував бундестаг. Для контексту, без тверджень про причину і наслідок."
+},
+"Einordnung": {
+"ar": "التقييم",
+"en": "Assessment",
+"pl": "Ocena",
+"ru": "Оценка",
+"tr": "Değerlendirme",
+"uk": "Оцінка"
+},
+"Einordnung automatisch mit KI erstellt und durch feste Regeln geprüft; maßgeblich sind die verlinkten Quellen.": {
+"ar": "أُنشئ التقييم تلقائيًا بالذكاء الاصطناعي وفُحص بقواعد ثابتة؛ والمرجع هو المصادر المرتبطة.",
+"en": "Assessment created automatically with AI and checked by fixed rules; the linked sources are authoritative.",
+"pl": "Ocena utworzona automatycznie przez AI i sprawdzona stałymi regułami; rozstrzygające są podlinkowane źródła.",
+"ru": "Оценка создана автоматически с помощью ИИ и проверена по строгим правилам; решающими являются указанные источники.",
+"tr": "Değerlendirme yapay zekâ ile otomatik oluşturuldu ve sabit kurallarla denetlendi; esas olan bağlantı verilen kaynaklardır.",
+"uk": "Оцінку створено автоматично за допомогою ШІ та перевірено за чіткими правилами; визначальними є наведені джерела."
+},
+"Einstellungen": {
+"ar": "الإعدادات",
+"en": "Settings",
+"pl": "Ustawienia",
+"ru": "Настройки",
+"tr": "Ayarlar",
+"uk": "Налаштування"
+},
+"Energiepreise": {
+"ar": "أسعار الطاقة",
+"en": "Energy prices",
+"pl": "Ceny energii",
+"ru": "Цены на энергию",
+"tr": "Enerji fiyatları",
+"uk": "Ціни на енергію"
+},
+"Energieversorgung": {
+"ar": "إمدادات الطاقة",
+"en": "Energy supply",
+"pl": "Zaopatrzenie w energię",
+"ru": "Энергоснабжение",
+"tr": "Enerji arzı",
+"uk": "Енергопостачання"
+},
+"Enquete-Kommission eingesetzt": {
+"ar": "شُكّلت لجنة تحقيق",
+"en": "Commission of inquiry set up",
+"pl": "Powołano komisję badawczą",
+"ru": "Создана комиссия по изучению вопроса",
+"tr": "Araştırma komisyonu kuruldu",
+"uk": "Створено дослідницьку комісію"
+},
+"Enthaltung": {
+"ar": "امتناع",
+"en": "Abstain",
+"pl": "Wstrzymuję się",
+"ru": "Воздержаться",
+"tr": "Çekimser",
+"uk": "Утриматися"
+},
+"Entwicklungspolitik": {
+"ar": "سياسة التنمية",
+"en": "Development policy",
+"pl": "Polityka rozwojowa",
+"ru": "Политика развития",
+"tr": "Kalkınma politikası",
+"uk": "Політика розвитку"
+},
+"Entwurf": {
+"ar": "مشروع",
+"en": "Draft",
+"pl": "Projekt",
+"ru": "Проект",
+"tr": "Tasarı",
+"uk": "Проєкт"
+},
+"Erläuterung und Quellenangaben": {
+"ar": "شرح ومصادر",
+"en": "Explanation and source credits",
+"pl": "Objaśnienia i źródła",
+"ru": "Пояснения и источники",
+"tr": "Açıklama ve kaynakça",
+"uk": "Пояснення та джерела"
+},
+"Erneuerbare Energien": {
+"ar": "الطاقة المتجددة",
+"en": "Renewable energy",
+"pl": "Energia odnawialna",
+"ru": "Возобновляемая энергия",
+"tr": "Yenilenebilir enerji",
+"uk": "Відновлювана енергія"
+},
+"Ernährung & Verbraucher": {
+"ar": "الغذاء والمستهلكون",
+"en": "Food & consumers",
+"pl": "Żywność i konsumenci",
+"ru": "Питание и потребители",
+"tr": "Gıda ve tüketiciler",
+"uk": "Харчування і споживачі"
+},
+"Es gibt keine feste Zahl. Auf die Titelseite kommt jedes Thema mit einer Gesamtnote ab {a} von 100 – an ruhigen Tagen wenige, an Tagen mit viel Geschehen mehr, mindestens {b} und höchstens {c}, damit es eine Zusammenfassung bleibt. Höchstens ein Drittel darf aus demselben Themenfeld stammen, höchstens ein Drittel ohne Deutschland-Bezug, und ein Thema braucht mindestens {d} verschiedene Medien. An jedem Punkt steht, warum er ausgewählt wurde.": {
+"ar": "لا يوجد عدد ثابت. يدخل الصفحة الأولى كل موضوع بدرجة إجمالية من {a} من 100 فأكثر – قليل في الأيام الهادئة وأكثر في الأيام المزدحمة، {b} على الأقل و{c} على الأكثر، ليبقى ملخصًا. لا يجوز أن يأتي أكثر من الثلث من المجال نفسه، ولا أكثر من الثلث دون صلة بألمانيا، ويحتاج الموضوع إلى {d} وسائل إعلام مختلفة على الأقل. عند كل بند يُذكر سبب اختياره.",
+"en": "There is no fixed number. Every topic with an overall score of {a} out of 100 or more makes the front page – few on quiet days, more on busy days, at least {b} and at most {c}, so that it remains a summary. At most a third may come from the same subject area, at most a third without a link to Germany, and a topic needs at least {d} different outlets. Each item states why it was selected.",
+"pl": "Nie ma stałej liczby. Na stronę główną trafia każdy temat z oceną łączną od {a} na 100 – w spokojne dni niewiele, w dni pełne wydarzeń więcej, co najmniej {b} i najwyżej {c}, aby pozostało podsumowaniem. Najwyżej jedna trzecia może pochodzić z tej samej dziedziny, najwyżej jedna trzecia bez związku z Niemcami, a temat potrzebuje co najmniej {d} różnych mediów. Przy każdym punkcie podano, dlaczego został wybrany.",
+"ru": "Фиксированного числа нет. На главную попадает каждая тема с общей оценкой от {a} из 100 – в спокойные дни немного, в насыщенные больше, минимум {b} и максимум {c}, чтобы оставаться обзором. Не более трети из одной тематической области, не более трети без связи с Германией, и для темы нужно минимум {d} разных СМИ. У каждого пункта указано, почему он выбран.",
+"tr": "Sabit bir sayı yoktur. 100 üzerinden en az {a} genel puan alan her konu ana sayfaya girer – sakin günlerde az, yoğun günlerde daha çok, özet kalması için en az {b} ve en fazla {c}. En fazla üçte biri aynı konu alanından, en fazla üçte biri Almanya bağlantısı olmadan gelebilir ve bir konu en az {d} farklı medya kuruluşu gerektirir. Her maddede neden seçildiği yazar.",
+"uk": "Фіксованої кількості немає. На головну потрапляє кожна тема із загальною оцінкою від {a} зі 100 – у спокійні дні небагато, у насичені більше, щонайменше {b} і щонайбільше {c}, щоб залишатися оглядом. Не більше третини з однієї тематичної галузі, не більше третини без зв'язку з Німеччиною, і для теми потрібно щонайменше {d} різних ЗМІ. Біля кожного пункту зазначено, чому його обрано."
+},
+"Etwas funktioniert nicht: Seite lädt nicht, Knopf reagiert nicht, Darstellung kaputt.": {
+"ar": "شيء لا يعمل: الصفحة لا تُحمَّل، الزر لا يستجيب، العرض معطّل.",
+"en": "Something doesn't work: page won't load, button doesn't respond, layout broken.",
+"pl": "Coś nie działa: strona się nie ładuje, przycisk nie reaguje, wygląd jest zepsuty.",
+"ru": "Что-то не работает: страница не загружается, кнопка не реагирует, вёрстка сломана.",
+"tr": "Bir şey çalışmıyor: sayfa yüklenmiyor, düğme tepki vermiyor, görünüm bozuk.",
+"uk": "Щось не працює: сторінка не завантажується, кнопка не реагує, верстка зламана."
+},
+"Europapolitik": {
+"ar": "السياسة الأوروبية",
+"en": "European policy",
+"pl": "Polityka europejska",
+"ru": "Европейская политика",
+"tr": "Avrupa politikası",
+"uk": "Європейська політика"
+},
+"Extremismus": {
+"ar": "التطرف",
+"en": "Extremism",
+"pl": "Ekstremizm",
+"ru": "Экстремизм",
+"tr": "Aşırıcılık",
+"uk": "Екстремізм"
+},
+"Fachkräfteeinwanderung": {
+"ar": "هجرة العمالة الماهرة",
+"en": "Skilled immigration",
+"pl": "Imigracja specjalistów",
+"ru": "Иммиграция специалистов",
+"tr": "Nitelikli göç",
+"uk": "Імміграція фахівців"
+},
+"Faktencheck": {
+"ar": "تدقيق الحقائق",
+"en": "Fact check",
+"pl": "Weryfikacja faktów",
+"ru": "Проверка фактов",
+"tr": "Doğruluk kontrolü",
+"uk": "Перевірка фактів"
+},
+"Faktenchecks": {
+"ar": "تدقيق الحقائق",
+"en": "Fact checks",
+"pl": "Weryfikacja faktów",
+"ru": "Проверки фактов",
+"tr": "Doğruluk kontrolleri",
+"uk": "Перевірка фактів"
+},
+"Faktenchecks durchsuchen": {
+"ar": "ابحث في تدقيقات الحقائق",
+"en": "Search fact checks",
+"pl": "Przeszukaj weryfikacje",
+"ru": "Поиск по проверкам фактов",
+"tr": "Doğruluk kontrollerinde ara",
+"uk": "Пошук у перевірках фактів"
+},
+"Faktenlage sammelt, was Politikerinnen und Politiker im Bundestag, in Programmen und Interviews sagen, und was im Parlament beschlossen wird. Jede Aussage steht mit Wortlaut und Link zur Quelle.": {
+"ar": "يجمع Faktenlage ما يقوله السياسيون في البوندستاغ وفي البرامج والمقابلات، وما يقرره البرلمان. كل تصريح مرفق بنصه الحرفي ورابط إلى المصدر.",
+"en": "Faktenlage collects what politicians say in the Bundestag, in manifestos and in interviews, and what parliament decides. Every statement comes with its exact wording and a link to the source.",
+"pl": "Faktenlage zbiera to, co politycy mówią w Bundestagu, w programach i wywiadach, oraz to, co uchwala parlament. Każda wypowiedź jest podana dosłownie, z linkiem do źródła.",
+"ru": "Faktenlage собирает, что политики говорят в бундестаге, в программах и интервью, и что решает парламент. Каждое высказывание приводится дословно и со ссылкой на источник.",
+"tr": "Faktenlage, siyasetçilerin Federal Mecliste, programlarda ve röportajlarda söylediklerini ve parlamentonun aldığı kararları toplar. Her açıklama tam metni ve kaynak bağlantısıyla yer alır.",
+"uk": "Faktenlage збирає те, що політики кажуть у бундестазі, у програмах та інтерв'ю, і що ухвалює парламент. Кожне висловлювання наведено дослівно з посиланням на джерело."
+},
+"Familie": {
+"ar": "الأسرة",
+"en": "Family",
+"pl": "Rodzina",
+"ru": "Семья",
+"tr": "Aile",
+"uk": "Сім'я"
+},
+"Fehler gefunden? Bitte mit Link auf die Seite melden.": {
+"ar": "وجدت خطأ؟ يرجى الإبلاغ مع رابط الصفحة.",
+"en": "Found a mistake? Please report it with a link to the page.",
+"pl": "Znalazłeś błąd? Zgłoś go z linkiem do strony.",
+"ru": "Нашли ошибку? Сообщите, пожалуйста, со ссылкой на страницу.",
+"tr": "Hata mı buldunuz? Lütfen sayfanın bağlantısıyla bildirin.",
+"uk": "Знайшли помилку? Повідомте, будь ласка, з посиланням на сторінку."
+},
+"Folgen": {
+"ar": "متابعة",
+"en": "Follow",
+"pl": "Obserwuj",
+"ru": "Следить",
+"tr": "Takip et",
+"uk": "Стежити"
+},
+"Forschung & Innovation": {
+"ar": "البحث والابتكار",
+"en": "Research & innovation",
+"pl": "Badania i innowacje",
+"ru": "Наука и инновации",
+"tr": "Araştırma ve inovasyon",
+"uk": "Дослідження та інновації"
+},
+"Frage": {
+"ar": "السؤال",
+"en": "Question",
+"pl": "Pytanie",
+"ru": "Вопрос",
+"tr": "Soru",
+"uk": "Питання"
+},
+"Fraktionen": {
+"ar": "الكتل البرلمانية",
+"en": "Parliamentary groups",
+"pl": "Kluby",
+"ru": "Фракции",
+"tr": "Meclis grupları",
+"uk": "Фракції"
+},
+"Früher zum Thema ({x}):": {
+"ar": "سابقًا حول الموضوع ({x}):",
+"en": "Earlier on this topic ({x}):",
+"pl": "Wcześniej w tym temacie ({x}):",
+"ru": "Ранее по теме ({x}):",
+"tr": "Bu konuda daha önce ({x}):",
+"uk": "Раніше на цю тему ({x}):"
+},
+"Frühere ({n})": {
+"ar": "سابقة ({n})",
+"en": "Earlier ({n})",
+"pl": "Wcześniejsze ({n})",
+"ru": "Ранее ({n})",
+"tr": "Daha önceki ({n})",
+"uk": "Раніші ({n})"
+},
+"Frühere Wochen": {
+"ar": "الأسابيع السابقة",
+"en": "Earlier weeks",
+"pl": "Wcześniejsze tygodnie",
+"ru": "Прошлые недели",
+"tr": "Önceki haftalar",
+"uk": "Попередні тижні"
+},
+"Früheres Mandat oder leitende Funktion ({n})": {
+"ar": "ولاية سابقة أو منصب قيادي ({n})",
+"en": "Former mandate or senior position ({n})",
+"pl": "Wcześniejszy mandat lub stanowisko kierownicze ({n})",
+"ru": "Прежний мандат или руководящая должность ({n})",
+"tr": "Eski görev veya üst düzey pozisyon ({n})",
+"uk": "Колишній мандат або керівна посада ({n})"
+},
+"Für alle Parteien gelten dieselben Regeln. Es gibt keine Gesamtnote für Personen oder Medien.": {
+"ar": "تسري القواعد نفسها على كل الأحزاب. لا توجد درجة إجمالية للأشخاص أو وسائل الإعلام.",
+"en": "The same rules apply to all parties. There is no overall score for people or media.",
+"pl": "Dla wszystkich partii obowiązują te same zasady. Nie ma oceny łącznej dla osób ani mediów.",
+"ru": "Для всех партий действуют одинаковые правила. Общей оценки для людей или СМИ нет.",
+"tr": "Tüm partiler için aynı kurallar geçerlidir. Kişiler veya medya için genel bir not yoktur.",
+"uk": "Для всіх партій діють однакові правила. Загальної оцінки для людей чи ЗМІ немає."
+},
+"Für erledigt erklärt": {
+"ar": "أُعلن منتهيًا",
+"en": "Declared settled",
+"pl": "Uznano za załatwione",
+"ru": "Объявлено исчерпанным",
+"tr": "Sonuçlanmış sayıldı",
+"uk": "Оголошено вичерпаним"
+},
+"Gefolgt": {
+"ar": "تتم المتابعة",
+"en": "Following",
+"pl": "Obserwujesz",
+"ru": "Вы следите",
+"tr": "Takip ediliyor",
+"uk": "Ви стежите"
+},
+"Geld im Bundeshaushalt": {
+"ar": "المال في الميزانية الاتحادية",
+"en": "Money in the federal budget",
+"pl": "Pieniądze w budżecie federalnym",
+"ru": "Деньги в федеральном бюджете",
+"tr": "Federal bütçedeki para",
+"uk": "Гроші у федеральному бюджеті"
+},
+"Gemeldete Lobbyarbeit zu Gesetzen dieses Themas": {
+"ar": "نشاط الضغط المُبلّغ عنه بشأن قوانين هذا الموضوع",
+"en": "Registered lobbying on laws in this topic",
+"pl": "Zgłoszony lobbing dotyczący ustaw z tego tematu",
+"ru": "Заявленный лоббизм по законам этой темы",
+"tr": "Bu konudaki yasalarla ilgili bildirilen lobicilik",
+"uk": "Заявлене лобіювання щодо законів цієї теми"
+},
+"Gemeldete Lobbyarbeit zu Gesetzen dieses Themas ({n})": {
+"ar": "الضغط المُعلن بشأن قوانين هذا الموضوع ({n})",
+"en": "Registered lobbying on bills in this topic ({n})",
+"pl": "Zgłoszony lobbing dotyczący ustaw w tym temacie ({n})",
+"ru": "Заявленное лоббирование по законам этой темы ({n})",
+"tr": "Bu konudaki yasalara ilişkin bildirilen lobi faaliyeti ({n})",
+"uk": "Заявлене лобіювання щодо законів цієї теми ({n})"
+},
+"Genannte Organisationen": {
+"ar": "المنظمات المذكورة",
+"en": "Organisations mentioned",
+"pl": "Wymienione organizacje",
+"ru": "Упомянутые организации",
+"tr": "Adı geçen kuruluşlar",
+"uk": "Згадані організації"
+},
+"Geprüft an:": {
+"ar": "دُقّق مقابل:",
+"en": "Checked against:",
+"pl": "Sprawdzono na podstawie:",
+"ru": "Проверено по:",
+"tr": "Karşılaştırıldığı kaynak:",
+"uk": "Перевірено за:"
+},
+"Geprüfte Angaben": {
+"ar": "معلومات مُدققة",
+"en": "Checked claims",
+"pl": "Sprawdzone informacje",
+"ru": "Проверенные сведения",
+"tr": "Kontrol edilen bilgiler",
+"uk": "Перевірені відомості"
+},
+"Gepunktet unterstrichene Wörter lassen sich antippen. Die Erklärungen sind von Hand geschrieben, nicht von einer KI.": {
+"ar": "يمكن النقر على الكلمات المسطّرة بخط منقّط. الشروح مكتوبة يدويًا وليس بالذكاء الاصطناعي. (الشروح بالألمانية.)",
+"en": "Words with a dotted underline can be tapped. The explanations are written by hand, not by an AI. (Explanations in German.)",
+"pl": "Słowa podkreślone kropkami można dotknąć. Objaśnienia napisano ręcznie, a nie przez AI. (Objaśnienia po niemiecku.)",
+"ru": "На слова с пунктирным подчёркиванием можно нажать. Пояснения написаны вручную, а не ИИ. (Пояснения на немецком.)",
+"tr": "Noktalı altı çizili kelimelere dokunulabilir. Açıklamalar yapay zekâ tarafından değil, elle yazılmıştır. (Açıklamalar Almanca.)",
+"uk": "На слова з пунктирним підкресленням можна натиснути. Пояснення написано вручну, а не ШІ. (Пояснення німецькою.)"
+},
+"Gerade in den Nachrichten": {
+"ar": "في الأخبار الآن",
+"en": "In the news right now",
+"pl": "Teraz w wiadomościach",
+"ru": "Сейчас в новостях",
+"tr": "Şu an gündemde",
+"uk": "Зараз у новинах"
+},
+"Gerade keine Regionalmeldungen.": {
+"ar": "لا توجد أخبار إقليمية حاليًا.",
+"en": "No regional news right now.",
+"pl": "Obecnie brak wiadomości regionalnych.",
+"ru": "Сейчас нет региональных новостей.",
+"tr": "Şu anda bölgesel haber yok.",
+"uk": "Зараз немає регіональних новин."
+},
+"Geschichten zum Ereignis": {
+"ar": "قصص حول الحدث",
+"en": "stories on this event",
+"pl": "artykułów o wydarzeniu",
+"ru": "сюжетов о событии",
+"tr": "olayla ilgili haber",
+"uk": "сюжетів про подію"
+},
+"Geschlechtliche Selbstbestimmung": {
+"ar": "تقرير الهوية الجنسية",
+"en": "Gender self-determination",
+"pl": "Samostanowienie płciowe",
+"ru": "Гендерное самоопределение",
+"tr": "Cinsiyet kimliğinde öz belirleme",
+"uk": "Гендерне самовизначення"
+},
+"Gesellschaft": {
+"ar": "المجتمع",
+"en": "Society",
+"pl": "Społeczeństwo",
+"ru": "Общество",
+"tr": "Toplum",
+"uk": "Суспільство"
+},
+"Gesetz": {
+"ar": "قانون",
+"en": "Law",
+"pl": "Ustawa",
+"ru": "Закон",
+"tr": "Yasa",
+"uk": "Закон"
+},
+"Gesetze": {
+"ar": "القوانين",
+"en": "Laws",
+"pl": "Ustawy",
+"ru": "Законы",
+"tr": "Yasalar",
+"uk": "Закони"
+},
+"Gesetze auf dem Weg": {
+"ar": "مشاريع قوانين قيد الإعداد",
+"en": "bills in progress",
+"pl": "ustaw w toku",
+"ru": "законопроектов в работе",
+"tr": "yoldaki yasa",
+"uk": "законопроєктів у роботі"
+},
+"Gesundheit & Pflege": {
+"ar": "الصحة والرعاية",
+"en": "Health & care",
+"pl": "Zdrowie i opieka",
+"ru": "Здравоохранение и уход",
+"tr": "Sağlık ve bakım",
+"uk": "Охорона здоров'я і догляд"
+},
+"Gleichstellung": {
+"ar": "المساواة",
+"en": "Equality",
+"pl": "Równouprawnienie",
+"ru": "Равноправие",
+"tr": "Eşitlik",
+"uk": "Рівноправність"
+},
+"Grenzen & Rückführung": {
+"ar": "الحدود والترحيل",
+"en": "Borders & returns",
+"pl": "Granice i powroty",
+"ru": "Границы и депортация",
+"tr": "Sınırlar ve geri gönderme",
+"uk": "Кордони і повернення"
+},
+"Grundsicherung & Bürgergeld": {
+"ar": "الضمان الأساسي",
+"en": "Basic income support",
+"pl": "Zabezpieczenie podstawowe",
+"ru": "Базовое обеспечение",
+"tr": "Temel gelir desteği",
+"uk": "Базове забезпечення"
+},
+"Haltung der Parteien": {
+"ar": "مواقف الأحزاب",
+"en": "Party positions",
+"pl": "Stanowiska partii",
+"ru": "Позиции партий",
+"tr": "Partilerin tutumu",
+"uk": "Позиції партій"
+},
+"Haltung der Parteien, Tabelle": {
+"ar": "مواقف الأحزاب، جدول",
+"en": "Party positions, table",
+"pl": "Stanowiska partii, tabela",
+"ru": "Позиции партий, таблица",
+"tr": "Partilerin tutumu, tablo",
+"uk": "Позиції партій, таблиця"
+},
+"Handel & Zölle": {
+"ar": "التجارة والرسوم الجمركية",
+"en": "Trade & tariffs",
+"pl": "Handel i cła",
+"ru": "Торговля и пошлины",
+"tr": "Ticaret ve gümrük",
+"uk": "Торгівля і мита"
+},
+"Hauptbereiche": {
+"ar": "الأقسام الرئيسية",
+"en": "Main sections",
+"pl": "Główne sekcje",
+"ru": "Основные разделы",
+"tr": "Ana bölümler",
+"uk": "Основні розділи"
+},
+"Heizen & Gebäude": {
+"ar": "التدفئة والمباني",
+"en": "Heating & buildings",
+"pl": "Ogrzewanie i budynki",
+"ru": "Отопление и здания",
+"tr": "Isınma ve binalar",
+"uk": "Опалення і будівлі"
+},
+"Hell": {
+"ar": "فاتح",
+"en": "Light",
+"pl": "Jasny",
+"ru": "Светлая",
+"tr": "Açık",
+"uk": "Світла"
+},
+"Heute": {
+"ar": "اليوم",
+"en": "Today",
+"pl": "Dziś",
+"ru": "Сегодня",
+"tr": "Bugün",
+"uk": "Сьогодні"
+},
+"Heute im Lobbyregister": {
+"ar": "حاليًا في سجل جماعات الضغط",
+"en": "Now in the lobby register",
+"pl": "Obecnie w rejestrze lobbystów",
+"ru": "Сейчас в реестре лоббистов",
+"tr": "Şu anda lobi sicilinde",
+"uk": "Зараз у реєстрі лобістів"
+},
+"Heute nichts, was die Schwelle erreicht.": {
+"ar": "لا شيء اليوم يبلغ العتبة.",
+"en": "Nothing today that reaches the threshold.",
+"pl": "Dziś nic nie osiąga progu.",
+"ru": "Сегодня ничего не достигло порога.",
+"tr": "Bugün eşiğe ulaşan bir şey yok.",
+"uk": "Сьогодні нічого не досягло порогу."
+},
+"Heute:": {
+"ar": "اليوم:",
+"en": "Today:",
+"pl": "Dziś:",
+"ru": "Сегодня:",
+"tr": "Bugün:",
+"uk": "Сьогодні:"
+},
+"Hinschauen": {
+"ar": "نظرة فاحصة",
+"en": "Taking a closer look",
+"pl": "Bliżej",
+"ru": "Пристальный взгляд",
+"tr": "Yakından bakış",
+"uk": "Пильний погляд"
+},
+"Hinschauen ›": {
+"ar": "نظرة فاحصة ›",
+"en": "Taking a closer look ›",
+"pl": "Bliżej ›",
+"ru": "Пристальный взгляд ›",
+"tr": "Yakından bakış ›",
+"uk": "Пильний погляд ›"
+},
+"Hochschulen": {
+"ar": "الجامعات",
+"en": "Universities",
+"pl": "Uczelnie",
+"ru": "Вузы",
+"tr": "Üniversiteler",
+"uk": "Виші"
+},
+"Hängt oft zusammen mit": {
+"ar": "يرتبط غالبًا بـ",
+"en": "Often connected with",
+"pl": "Często powiązane z",
+"ru": "Часто связано с",
+"tr": "Sıklıkla bağlantılı",
+"uk": "Часто пов'язано з"
+},
+"Hängt oft zusammen mit:": {
+"ar": "يرتبط غالبًا بـ:",
+"en": "Often connected with:",
+"pl": "Często powiązane z:",
+"ru": "Часто связано с:",
+"tr": "Sıklıkla bağlantılı:",
+"uk": "Часто пов'язано з:"
+},
+"Ich folge": {
+"ar": "ما أتابعه",
+"en": "Following",
+"pl": "Obserwuję",
+"ru": "Я слежу",
+"tr": "Takip ettiklerim",
+"uk": "Я стежу"
+},
+"Im Bundestag": {
+"ar": "في البوندستاغ",
+"en": "In the Bundestag",
+"pl": "W Bundestagu",
+"ru": "В бундестаге",
+"tr": "Federal Mecliste",
+"uk": "У бундестазі"
+},
+"Im Kern richtig, lässt aber Wichtiges weg.": {
+"ar": "صحيح في جوهره، لكنه يغفل أمورًا مهمة.",
+"en": "Essentially correct, but leaves out important points.",
+"pl": "W zasadzie prawdziwe, ale pomija ważne kwestie.",
+"ru": "По сути верно, но упускает важное.",
+"tr": "Özünde doğru, ancak önemli noktaları atlıyor.",
+"uk": "По суті правильно, але оминає важливе."
+},
+"Im Vermittlungsverfahren": {
+"ar": "قيد الوساطة",
+"en": "In mediation",
+"pl": "W postępowaniu pojednawczym",
+"ru": "На согласительной процедуре",
+"tr": "Arabuluculuk sürecinde",
+"uk": "На погоджувальній процедурі"
+},
+"Impressum": {
+"ar": "بيانات النشر",
+"en": "Legal notice",
+"pl": "Stopka redakcyjna",
+"ru": "Выходные данные",
+"tr": "Künye",
+"uk": "Вихідні дані"
+},
+"In Kraft": {
+"ar": "ساري المفعول",
+"en": "In force",
+"pl": "Obowiązuje",
+"ru": "Вступил в силу",
+"tr": "Yürürlükte",
+"uk": "Набрав чинності"
+},
+"In Meldungen genannt": {
+"ar": "مذكورون في الأخبار",
+"en": "Mentioned in reports",
+"pl": "Wymienieni w doniesieniach",
+"ru": "Упоминаются в сообщениях",
+"tr": "Haberlerde adı geçenler",
+"uk": "Згадуються в повідомленнях"
+},
+"In Zusagen suchen": {
+"ar": "ابحث في الوعود",
+"en": "Search pledges",
+"pl": "Szukaj w obietnicach",
+"ru": "Поиск по обещаниям",
+"tr": "Vaatlerde ara",
+"uk": "Пошук в обіцянках"
+},
+"In Zusagen suchen, z. B. Rente": {
+"ar": "ابحث في الوعود، مثل التقاعد",
+"en": "Search pledges, e.g. pensions",
+"pl": "Szukaj w obietnicach, np. emerytura",
+"ru": "Поиск по обещаниям, напр. пенсия",
+"tr": "Vaatlerde ara, ör. emeklilik",
+"uk": "Пошук в обіцянках, напр. пенсія"
+},
+"In deiner Nähe": {
+"ar": "بالقرب منك",
+"en": "Near you",
+"pl": "W pobliżu",
+"ru": "Рядом с вами",
+"tr": "Yakınında",
+"uk": "Поруч із вами"
+},
+"In den Nachrichten": {
+"ar": "في الأخبار",
+"en": "In the news",
+"pl": "W wiadomościach",
+"ru": "В новостях",
+"tr": "Haberlerde",
+"uk": "У новинах"
+},
+"In den letzten 14 Tagen keine Nachrichten.": {
+"ar": "لا أخبار في آخر 14 يومًا.",
+"en": "No news in the last 14 days.",
+"pl": "Brak wiadomości z ostatnich 14 dni.",
+"ru": "За последние 14 дней новостей нет.",
+"tr": "Son 14 günde haber yok.",
+"uk": "За останні 14 днів новин немає."
+},
+"In dieser Wahlperiode noch keine Gesetze zu diesem Thema.": {
+"ar": "لا قوانين بشأن هذا الموضوع بعد في هذه الدورة.",
+"en": "No laws on this topic yet in this legislative term.",
+"pl": "W tej kadencji brak jeszcze ustaw na ten temat.",
+"ru": "В этом созыве законов по этой теме пока нет.",
+"tr": "Bu yasama döneminde bu konuda henüz yasa yok.",
+"uk": "У цьому скликанні законів на цю тему ще немає."
+},
+"Industrie & Mittelstand": {
+"ar": "الصناعة والشركات المتوسطة",
+"en": "Industry & SMEs",
+"pl": "Przemysł i MŚP",
+"ru": "Промышленность и средний бизнес",
+"tr": "Sanayi ve KOBİ'ler",
+"uk": "Промисловість і середній бізнес"
+},
+"Infrastruktur & Verkehr": {
+"ar": "البنية التحتية والنقل",
+"en": "Infrastructure & transport",
+"pl": "Infrastruktura i transport",
+"ru": "Инфраструктура и транспорт",
+"tr": "Altyapı ve ulaşım",
+"uk": "Інфраструктура і транспорт"
+},
+"Inhaltlichen Fehler auf dieser Seite melden": {
+"ar": "الإبلاغ عن خطأ في محتوى هذه الصفحة",
+"en": "Report an error in the content of this page",
+"pl": "Zgłoś błąd w treści tej strony",
+"ru": "Сообщить об ошибке в содержании этой страницы",
+"tr": "Bu sayfadaki içerik hatasını bildir",
+"uk": "Повідомити про помилку у змісті цієї сторінки"
+},
+"Inhaltlicher Fehler": {
+"ar": "خطأ في المحتوى",
+"en": "Error in content",
+"pl": "Błąd w treści",
+"ru": "Ошибка в содержании",
+"tr": "İçerik hatası",
+"uk": "Помилка у змісті"
+},
+"Innere Sicherheit": {
+"ar": "الأمن الداخلي",
+"en": "Internal security",
+"pl": "Bezpieczeństwo wewnętrzne",
+"ru": "Внутренняя безопасность",
+"tr": "İç güvenlik",
+"uk": "Внутрішня безпека"
+},
+"Integration": {
+"ar": "الاندماج",
+"en": "Integration",
+"pl": "Integracja",
+"ru": "Интеграция",
+"tr": "Uyum",
+"uk": "Інтеграція"
+},
+"Ja": {
+"ar": "نعم",
+"en": "Yes",
+"pl": "Tak",
+"ru": "Да",
+"tr": "Evet",
+"uk": "Так"
+},
+"Jedes Thema, jede Abgeordnete und die Titelseite gibt es als RSS-Feed, ohne Konto und ohne Tracking. Der Link steht unten auf der jeweiligen Seite.": {
+"ar": "كل موضوع وكل نائب والصفحة الأولى متاحة كخلاصة RSS، دون حساب ودون تتبع. الرابط في أسفل كل صفحة.",
+"en": "Every topic, every MP and the front page are available as an RSS feed, with no account and no tracking. The link is at the bottom of each page.",
+"pl": "Każdy temat, każdy poseł i strona główna są dostępne jako kanał RSS, bez konta i bez śledzenia. Link jest na dole danej strony.",
+"ru": "Каждая тема, каждый депутат и главная страница доступны как RSS-лента, без регистрации и отслеживания. Ссылка внизу соответствующей страницы.",
+"tr": "Her konu, her milletvekili ve ana sayfa hesap ve takip olmadan RSS beslemesi olarak mevcuttur. Bağlantı ilgili sayfanın altındadır.",
+"uk": "Кожна тема, кожен депутат і головна сторінка доступні як RSS-стрічка, без реєстрації та відстеження. Посилання внизу відповідної сторінки."
+},
+"Jetzt": {
+"ar": "الآن",
+"en": "Now",
+"pl": "Teraz",
+"ru": "Сейчас",
+"tr": "Şimdi",
+"uk": "Зараз"
+},
+"Justiz & Rechtsstaat": {
+"ar": "القضاء وسيادة القانون",
+"en": "Justice & rule of law",
+"pl": "Wymiar sprawiedliwości i praworządność",
+"ru": "Юстиция и правовое государство",
+"tr": "Yargı ve hukuk devleti",
+"uk": "Юстиція і правова держава"
+},
+"KI & Plattformen": {
+"ar": "الذكاء الاصطناعي والمنصات",
+"en": "AI & platforms",
+"pl": "AI i platformy",
+"ru": "ИИ и платформы",
+"tr": "Yapay zekâ ve platformlar",
+"uk": "ШІ і платформи"
+},
+"KI-Einordnung": {
+"ar": "تقييم بالذكاء الاصطناعي",
+"en": "AI assessment",
+"pl": "Ocena AI",
+"ru": "Оценка ИИ",
+"tr": "Yapay zekâ değerlendirmesi",
+"uk": "Оцінка ШІ"
+},
+"Kalender": {
+"ar": "التقويم",
+"en": "Calendar",
+"pl": "Kalendarz",
+"ru": "Календарь",
+"tr": "Takvim",
+"uk": "Календар"
+},
+"Keine Befunde.": {
+"ar": "لا نتائج.",
+"en": "No findings.",
+"pl": "Brak ustaleń.",
+"ru": "Находок нет.",
+"tr": "Bulgu yok.",
+"uk": "Знахідок немає."
+},
+"Keine Redaktion und keine KI wählt aus, sondern feste Regeln. Ein Thema ist ein Ereignis mit allen Geschichten dazu aus den letzten {a} Stunden. Jedes Thema bekommt Teilnoten zwischen 0 und 1:": {
+"ar": "لا تختار هيئة تحرير ولا ذكاء اصطناعي، بل قواعد ثابتة. الموضوع حدث مع كل القصص المتعلقة به من آخر {a} ساعة. يحصل كل موضوع على درجات فرعية بين 0 و1:",
+"en": "No editorial team and no AI makes the selection, but fixed rules. A topic is an event with all related stories from the last {a} hours. Each topic receives sub-scores between 0 and 1:",
+"pl": "Wyboru nie dokonuje redakcja ani AI, lecz stałe reguły. Temat to wydarzenie ze wszystkimi materiałami o nim z ostatnich {a} godzin. Każdy temat otrzymuje oceny cząstkowe od 0 do 1:",
+"ru": "Отбор делает не редакция и не ИИ, а строгие правила. Тема – это событие со всеми материалами о нём за последние {a} часов. Каждая тема получает подоценки от 0 до 1:",
+"tr": "Seçimi ne bir editör ekibi ne de yapay zekâ yapar; sabit kurallar yapar. Bir konu, son {a} saatteki ilgili tüm haberleriyle bir olaydır. Her konu 0 ile 1 arasında alt puanlar alır:",
+"uk": "Відбір робить не редакція і не ШІ, а чіткі правила. Тема – це подія з усіма матеріалами про неї за останні {a} годин. Кожна тема отримує підоцінки від 0 до 1:"
+},
+"Keine Streitfrage mit Positionen von mindestens drei Parteien.": {
+"ar": "لا توجد مسألة خلافية بمواقف ثلاثة أحزاب على الأقل.",
+"en": "No contested question with positions from at least three parties.",
+"pl": "Brak spornej kwestii ze stanowiskami co najmniej trzech partii.",
+"ru": "Нет спорного вопроса с позициями минимум трёх партий.",
+"tr": "En az üç partinin tutum aldığı tartışmalı bir soru yok.",
+"uk": "Немає спірного питання з позиціями щонайменше трьох партій."
+},
+"Keine Zusage passt.": {
+"ar": "لا يوجد وعد مطابق.",
+"en": "No matching pledge.",
+"pl": "Brak pasujących obietnic.",
+"ru": "Подходящих обещаний нет.",
+"tr": "Eşleşen vaat yok.",
+"uk": "Відповідних обіцянок немає."
+},
+"Keine Zusagen zu diesem Thema.": {
+"ar": "لا وعود بشأن هذا الموضوع.",
+"en": "No pledges on this topic.",
+"pl": "Brak obietnic na ten temat.",
+"ru": "Обещаний по этой теме нет.",
+"tr": "Bu konuda vaat yok.",
+"uk": "Обіцянок на цю тему немає."
+},
+"Kernbereich der Regierung": {
+"ar": "الصلاحيات الجوهرية للحكومة",
+"en": "core area of government",
+"pl": "kluczowy obszar rządu",
+"ru": "ядро исполнительной власти",
+"tr": "hükümetin çekirdek alanı",
+"uk": "ядро виконавчої влади"
+},
+"Klima & Energie": {
+"ar": "المناخ والطاقة",
+"en": "Climate & energy",
+"pl": "Klimat i energia",
+"ru": "Климат и энергетика",
+"tr": "İklim ve enerji",
+"uk": "Клімат і енергетика"
+},
+"Klimaschutz": {
+"ar": "حماية المناخ",
+"en": "Climate protection",
+"pl": "Ochrona klimatu",
+"ru": "Защита климата",
+"tr": "İklim koruma",
+"uk": "Захист клімату"
+},
+"Konjunktur & Inflation": {
+"ar": "الوضع الاقتصادي والتضخم",
+"en": "Economy & inflation",
+"pl": "Koniunktura i inflacja",
+"ru": "Конъюнктура и инфляция",
+"tr": "Konjonktür ve enflasyon",
+"uk": "Кон'юнктура та інфляція"
+},
+"Kontakt": {
+"ar": "التواصل",
+"en": "Contact",
+"pl": "Kontakt",
+"ru": "Контакт",
+"tr": "İletişim",
+"uk": "Контакт"
+},
+"Kontakt und Profil beim Bundestag": {
+"ar": "التواصل والملف في البوندستاغ",
+"en": "Contact and profile at the Bundestag",
+"pl": "Kontakt i profil w Bundestagu",
+"ru": "Контакт и профиль на сайте бундестага",
+"tr": "Federal Meclis'te iletişim ve profil",
+"uk": "Контакт і профіль на сайті бундестагу"
+},
+"Kontext": {
+"ar": "السياق",
+"en": "Context",
+"pl": "Kontekst",
+"ru": "Контекст",
+"tr": "Bağlam",
+"uk": "Контекст"
+},
+"Kopiert": {
+"ar": "تم النسخ",
+"en": "Copied",
+"pl": "Skopiowano",
+"ru": "Скопировано",
+"tr": "Kopyalandı",
+"uk": "Скопійовано"
+},
+"Krankenhäuser & Versorgung": {
+"ar": "المستشفيات والرعاية الصحية",
+"en": "Hospitals & care provision",
+"pl": "Szpitale i opieka medyczna",
+"ru": "Больницы и медпомощь",
+"tr": "Hastaneler ve sağlık hizmeti",
+"uk": "Лікарні та медична допомога"
+},
+"Krankenversicherung": {
+"ar": "التأمين الصحي",
+"en": "Health insurance",
+"pl": "Ubezpieczenie zdrowotne",
+"ru": "Медицинское страхование",
+"tr": "Sağlık sigortası",
+"uk": "Медичне страхування"
+},
+"Kultur": {
+"ar": "الثقافة",
+"en": "Culture",
+"pl": "Kultura",
+"ru": "Культура",
+"tr": "Kültür",
+"uk": "Культура"
+},
+"Kultur & Medien": {
+"ar": "الثقافة والإعلام",
+"en": "Culture & media",
+"pl": "Kultura i media",
+"ru": "Культура и СМИ",
+"tr": "Kültür ve medya",
+"uk": "Культура і ЗМІ"
+},
+"Kurswechsel": {
+"ar": "تغيّر المواقف",
+"en": "Changes of course",
+"pl": "Zmiany kursu",
+"ru": "Смена курса",
+"tr": "Rota değişiklikleri",
+"uk": "Зміна курсу"
+},
+"Kurswechsel in Wahlprogrammen": {
+"ar": "تغيّر المواقف في البرامج الانتخابية",
+"en": "Changes of course in election manifestos",
+"pl": "Zmiany kursu w programach wyborczych",
+"ru": "Смена курса в предвыборных программах",
+"tr": "Seçim programlarında rota değişiklikleri",
+"uk": "Зміна курсу у виборчих програмах"
+},
+"Kürzlich in Kraft getreten": {
+"ar": "دخلت حيز التنفيذ مؤخرًا",
+"en": "Recently came into force",
+"pl": "Niedawno weszły w życie",
+"ru": "Недавно вступили в силу",
+"tr": "Yakında yürürlüğe girdi",
+"uk": "Нещодавно набрали чинності"
+},
+"Landwirtschaft": {
+"ar": "الزراعة",
+"en": "Agriculture",
+"pl": "Rolnictwo",
+"ru": "Сельское хозяйство",
+"tr": "Tarım",
+"uk": "Сільське господарство"
+},
+"Landwirtschaft & Umwelt": {
+"ar": "الزراعة والبيئة",
+"en": "Agriculture & environment",
+"pl": "Rolnictwo i środowisko",
+"ru": "Сельское хозяйство и экология",
+"tr": "Tarım ve çevre",
+"uk": "Сільське господарство і довкілля"
+},
+"Lobbyarbeit: {x}": {
+"ar": "الضغط: {x}",
+"en": "Lobbying: {x}",
+"pl": "Lobbing: {x}",
+"ru": "Лоббирование: {x}",
+"tr": "Lobi faaliyeti: {x}",
+"uk": "Лобіювання: {x}"
+},
+"Lobbyismus & Transparenz": {
+"ar": "الضغط والشفافية",
+"en": "Lobbying & transparency",
+"pl": "Lobbing i przejrzystość",
+"ru": "Лоббизм и прозрачность",
+"tr": "Lobicilik ve şeffaflık",
+"uk": "Лобізм і прозорість"
+},
+"Länder & Kommunen": {
+"ar": "الولايات والبلديات",
+"en": "States & municipalities",
+"pl": "Landy i gminy",
+"ru": "Земли и муниципалитеты",
+"tr": "Eyaletler ve belediyeler",
+"uk": "Землі та громади"
+},
+"Medienbericht (nur Hinweisgeber)": {
+"ar": "تقرير إعلامي (مؤشر فقط)",
+"en": "media report (lead only)",
+"pl": "doniesienie medialne (tylko wskazówka)",
+"ru": "сообщение СМИ (только как подсказка)",
+"tr": "medya haberi (yalnızca ipucu)",
+"uk": "повідомлення ЗМІ (лише як підказка)"
+},
+"Mediengruppen für die Teilnote „Spektrum“": {
+"ar": "مجموعات وسائل الإعلام للدرجة الفرعية «الطيف»",
+"en": "Media groups for the “spectrum” sub-score",
+"pl": "Grupy mediów dla oceny cząstkowej „spektrum”",
+"ru": "Группы СМИ для подоценки «спектр»",
+"tr": "“Yelpaze” alt puanı için medya grupları",
+"uk": "Групи ЗМІ для підоцінки «спектр»"
+},
+"Mehr zum selben Ereignis": {
+"ar": "المزيد عن الحدث نفسه",
+"en": "More on the same event",
+"pl": "Więcej o tym wydarzeniu",
+"ru": "Ещё об этом событии",
+"tr": "Aynı olayla ilgili daha fazlası",
+"uk": "Більше про цю подію"
+},
+"Mein Wahlkreis": {
+"ar": "دائرتي الانتخابية",
+"en": "My constituency",
+"pl": "Mój okręg",
+"ru": "Мой избирательный округ",
+"tr": "Seçim bölgem",
+"uk": "Мій виборчий округ"
+},
+"Meine Abgeordneten": {
+"ar": "نوابي",
+"en": "My MPs",
+"pl": "Moi posłowie",
+"ru": "Мои депутаты",
+"tr": "Milletvekillerim",
+"uk": "Мої депутати"
+},
+"Meins": {
+"ar": "الخاص بي",
+"en": "Mine",
+"pl": "Moje",
+"ru": "Моё",
+"tr": "Benim",
+"uk": "Моє"
+},
+"Meldung von {x}": {
+"ar": "خبر من {x}",
+"en": "Report by {x}",
+"pl": "Doniesienie: {x}",
+"ru": "Сообщение: {x}",
+"tr": "{x} haberi",
+"uk": "Повідомлення: {x}"
+},
+"Menschenrechte": {
+"ar": "حقوق الإنسان",
+"en": "Human rights",
+"pl": "Prawa człowieka",
+"ru": "Права человека",
+"tr": "İnsan hakları",
+"uk": "Права людини"
+},
+"Methodik": {
+"ar": "المنهجية",
+"en": "Methodology",
+"pl": "Metodologia",
+"ru": "Методика",
+"tr": "Yöntem",
+"uk": "Методика"
+},
+"Migration & Integration": {
+"ar": "الهجرة والاندماج",
+"en": "Migration & integration",
+"pl": "Migracja i integracja",
+"ru": "Миграция и интеграция",
+"tr": "Göç ve uyum",
+"uk": "Міграція та інтеграція"
+},
+"Mindestlohn & Tarife": {
+"ar": "الحد الأدنى للأجور والاتفاقات الجماعية",
+"en": "Minimum wage & collective pay",
+"pl": "Płaca minimalna i układy zbiorowe",
+"ru": "Минимальная зарплата и тарифы",
+"tr": "Asgari ücret ve toplu sözleşme",
+"uk": "Мінімальна зарплата і тарифи"
+},
+"Mit den verfügbaren Quellen nicht zu entscheiden.": {
+"ar": "لا يمكن الحسم بالمصادر المتاحة.",
+"en": "Cannot be decided with the available sources.",
+"pl": "Nie da się rozstrzygnąć na podstawie dostępnych źródeł.",
+"ru": "Невозможно решить по доступным источникам.",
+"tr": "Mevcut kaynaklarla karar verilemiyor.",
+"uk": "Неможливо вирішити за наявними джерелами."
+},
+"Mitglied von Bundestag oder Bundesregierung genannt": {
+"ar": "ذُكر عضو في البوندستاغ أو الحكومة الاتحادية",
+"en": "member of the Bundestag or federal government mentioned",
+"pl": "wymieniono członka Bundestagu lub rządu",
+"ru": "упомянут член бундестага или правительства",
+"tr": "Federal Meclis veya hükümet üyesi anıldı",
+"uk": "згадано члена бундестагу або уряду"
+},
+"NATO & Bündnisse": {
+"ar": "الناتو والتحالفات",
+"en": "NATO & alliances",
+"pl": "NATO i sojusze",
+"ru": "НАТО и союзы",
+"tr": "NATO ve ittifaklar",
+"uk": "НАТО і союзи"
+},
+"Nach Ergebnis filtern": {
+"ar": "التصفية حسب النتيجة",
+"en": "Filter by result",
+"pl": "Filtruj według wyniku",
+"ru": "Фильтр по результату",
+"tr": "Sonuca göre filtrele",
+"uk": "Фільтр за результатом"
+},
+"Nach Ministerium": {
+"ar": "حسب الوزارة",
+"en": "By ministry",
+"pl": "Według ministerstwa",
+"ru": "По министерствам",
+"tr": "Bakanlığa göre",
+"uk": "За міністерствами"
+},
+"Nach Stand filtern": {
+"ar": "التصفية حسب الحالة",
+"en": "Filter by status",
+"pl": "Filtruj według stanu",
+"ru": "Фильтр по статусу",
+"tr": "Duruma göre filtrele",
+"uk": "Фільтр за статусом"
+},
+"Nach fragender Fraktion": {
+"ar": "حسب الكتلة السائلة",
+"en": "By parliamentary group asking",
+"pl": "Według pytającego klubu",
+"ru": "По фракции, задавшей вопрос",
+"tr": "Soruyu soran gruba göre",
+"uk": "За фракцією, що запитує"
+},
+"Nachricht": {
+"ar": "خبر",
+"en": "news story",
+"pl": "wiadomość",
+"ru": "новость",
+"tr": "haber",
+"uk": "новина"
+},
+"Nachrichten": {
+"ar": "الأخبار",
+"en": "News",
+"pl": "Wiadomości",
+"ru": "Новости",
+"tr": "Haberler",
+"uk": "Новини"
+},
+"Name": {
+"ar": "الاسم",
+"en": "Name",
+"pl": "Nazwisko",
+"ru": "Имя",
+"tr": "İsim",
+"uk": "Ім'я"
+},
+"Name, z. B. Scheer": {
+"ar": "الاسم، مثل Scheer",
+"en": "Name, e.g. Scheer",
+"pl": "Nazwisko, np. Scheer",
+"ru": "Имя, напр. Scheer",
+"tr": "İsim, ör. Scheer",
+"uk": "Ім'я, напр. Scheer"
+},
+"Namentliche Abstimmungen": {
+"ar": "التصويتات بالأسماء",
+"en": "Roll-call votes",
+"pl": "Głosowania imienne",
+"ru": "Поименные голосования",
+"tr": "Adla oylamalar",
+"uk": "Поіменні голосування"
+},
+"Namentliche Abstimmungen im Bundestag, bestätigt durch das Plenarprotokoll.": {
+"ar": "تصويتات بالأسماء في البوندستاغ، مؤكدة بمحضر الجلسة العامة.",
+"en": "Roll-call votes in the Bundestag, confirmed by the plenary record.",
+"pl": "Głosowania imienne w Bundestagu, potwierdzone protokołem posiedzenia.",
+"ru": "Поименные голосования в бундестаге, подтверждённые стенограммой.",
+"tr": "Federal Meclis'te adla oylamalar, genel kurul tutanağıyla doğrulanmış.",
+"uk": "Поіменні голосування в бундестазі, підтверджені стенограмою."
+},
+"Nein": {
+"ar": "لا",
+"en": "No",
+"pl": "Nie",
+"ru": "Нет",
+"tr": "Hayır",
+"uk": "Ні"
+},
+"Neu bei dem, dem du folgst": {
+"ar": "جديد فيما تتابعه",
+"en": "New in what you follow",
+"pl": "Nowości w obserwowanych",
+"ru": "Новое в том, за чем вы следите",
+"tr": "Takip ettiklerinde yeni",
+"uk": "Нове в тому, за чим ви стежите"
+},
+"Neu geprüft": {
+"ar": "دُقّق حديثًا",
+"en": "Newly checked",
+"pl": "Nowo sprawdzone",
+"ru": "Недавно проверено",
+"tr": "Yeni kontrol edildi",
+"uk": "Нещодавно перевірено"
+},
+"Neuerer Stand": {
+"ar": "تطور أحدث",
+"en": "Newer development",
+"pl": "Nowszy stan",
+"ru": "Новое развитие",
+"tr": "Daha yeni gelişme",
+"uk": "Новіший стан"
+},
+"Neueste Aussagen": {
+"ar": "أحدث التصريحات",
+"en": "Latest statements",
+"pl": "Najnowsze wypowiedzi",
+"ru": "Последние высказывания",
+"tr": "En yeni açıklamalar",
+"uk": "Останні висловлювання"
+},
+"Nicht beantwortet wegen Nichtanwesenheit des Fragestellers": {
+"ar": "لم تتم الإجابة لغياب السائل",
+"en": "Not answered because the questioner was absent",
+"pl": "Bez odpowiedzi z powodu nieobecności pytającego",
+"ru": "Не отвечено из-за отсутствия автора вопроса",
+"tr": "Soru sahibi bulunmadığından yanıtlanmadı",
+"uk": "Без відповіді через відсутність автора запитання"
+},
+"Nicht verfügbar": {
+"ar": "غير متاح",
+"en": "Not available",
+"pl": "Niedostępne",
+"ru": "Недоступно",
+"tr": "Mevcut değil",
+"uk": "Недоступно"
+},
+"Nichts gefunden.": {
+"ar": "لم يُعثر على شيء.",
+"en": "Nothing found.",
+"pl": "Nic nie znaleziono.",
+"ru": "Ничего не найдено.",
+"tr": "Bir şey bulunamadı.",
+"uk": "Нічого не знайдено."
+},
+"Niemand gefunden.": {
+"ar": "لم يُعثر على أحد.",
+"en": "No one found.",
+"pl": "Nikogo nie znaleziono.",
+"ru": "Никого не найдено.",
+"tr": "Kimse bulunamadı.",
+"uk": "Нікого не знайдено."
+},
+"Noch keine Nachrichten ausgewertet.": {
+"ar": "لم تُحلَّل أي أخبار بعد.",
+"en": "No news analysed yet.",
+"pl": "Nie przeanalizowano jeszcze wiadomości.",
+"ru": "Новости ещё не обработаны.",
+"tr": "Henüz haber değerlendirilmedi.",
+"uk": "Новини ще не опрацьовано."
+},
+"Noch keine geprüften Aussagen.": {
+"ar": "لا تصريحات مدقّقة بعد.",
+"en": "No checked statements yet.",
+"pl": "Brak jeszcze sprawdzonych wypowiedzi.",
+"ru": "Проверенных высказываний пока нет.",
+"tr": "Henüz kontrol edilmiş açıklama yok.",
+"uk": "Перевірених висловлювань ще немає."
+},
+"Noch nicht beantwortet": {
+"ar": "لم تتم الإجابة بعد",
+"en": "Not yet answered",
+"pl": "Jeszcze bez odpowiedzi",
+"ru": "Ответа пока нет",
+"tr": "Henüz yanıtlanmadı",
+"uk": "Відповіді поки немає"
+},
+"Noch nicht beraten": {
+"ar": "لم يُناقش بعد",
+"en": "Not yet debated",
+"pl": "Jeszcze nie rozpatrzono",
+"ru": "Ещё не рассмотрено",
+"tr": "Henüz görüşülmedi",
+"uk": "Ще не розглянуто"
+},
+"Noch nicht erfüllt": {
+"ar": "لم يتحقق بعد",
+"en": "Not yet fulfilled",
+"pl": "Jeszcze niespełnione",
+"ru": "Ещё не выполнено",
+"tr": "Henüz yerine getirilmedi",
+"uk": "Ще не виконано"
+},
+"Noch nicht geprüft.": {
+"ar": "لم يُدقَّق بعد.",
+"en": "Not yet checked.",
+"pl": "Jeszcze nie sprawdzono.",
+"ru": "Ещё не проверено.",
+"tr": "Henüz kontrol edilmedi.",
+"uk": "Ще не перевірено."
+},
+"Noch nichts.": {
+"ar": "لا شيء بعد.",
+"en": "Nothing yet.",
+"pl": "Jeszcze nic.",
+"ru": "Пока ничего.",
+"tr": "Henüz bir şey yok.",
+"uk": "Поки нічого."
+},
+"Nächste Sitzungswoche": {
+"ar": "أسبوع الجلسات القادم",
+"en": "Next sitting week",
+"pl": "Następny tydzień posiedzeń",
+"ru": "Следующая неделя заседаний",
+"tr": "Sonraki oturum haftası",
+"uk": "Наступний тиждень засідань"
+},
+"Oder nach Namen": {
+"ar": "أو بالاسم",
+"en": "Or by name",
+"pl": "Lub według nazwiska",
+"ru": "Или по имени",
+"tr": "Ya da isme göre",
+"uk": "Або за ім'ям"
+},
+"Offene Daten gibt es nur in der öffentlichen Fassung.": {
+"ar": "البيانات المفتوحة متاحة فقط في النسخة العامة.",
+"en": "Open data is only available in the public version.",
+"pl": "Otwarte dane są dostępne tylko w wersji publicznej.",
+"ru": "Открытые данные есть только в публичной версии.",
+"tr": "Açık veri yalnızca kamuya açık sürümde var.",
+"uk": "Відкриті дані є лише в публічній версії."
+},
+"Original": {
+"ar": "الأصل",
+"en": "Original",
+"pl": "Oryginał",
+"ru": "Оригинал",
+"tr": "Orijinal",
+"uk": "Оригінал"
+},
+"Ort für den Lokalteil": {
+"ar": "المكان للقسم المحلي",
+"en": "Town for the local section",
+"pl": "Miejscowość dla działu lokalnego",
+"ru": "Город для местного раздела",
+"tr": "Yerel bölüm için yer",
+"uk": "Місто для місцевого розділу"
+},
+"Ort nicht gefunden.": {
+"ar": "لم يُعثر على المكان.",
+"en": "Town not found.",
+"pl": "Nie znaleziono miejscowości.",
+"ru": "Город не найден.",
+"tr": "Yer bulunamadı.",
+"uk": "Місто не знайдено."
+},
+"Ort oder Postleitzahl": {
+"ar": "المدينة أو الرمز البريدي",
+"en": "Town or postcode",
+"pl": "Miejscowość lub kod pocztowy",
+"ru": "Город или индекс",
+"tr": "Yer veya posta kodu",
+"uk": "Місто або індекс"
+},
+"Ort voreinstellen:": {
+"ar": "تعيين المكان مسبقًا:",
+"en": "Preset a town:",
+"pl": "Ustaw miejscowość:",
+"ru": "Задать город заранее:",
+"tr": "Yeri önceden ayarla:",
+"uk": "Задати місто заздалегідь:"
+},
+"Partei/Person selbst": {
+"ar": "الحزب/الشخص نفسه",
+"en": "party/person themselves",
+"pl": "sama partia/osoba",
+"ru": "сама партия/персона",
+"tr": "partinin/kişinin kendisi",
+"uk": "сама партія/особа"
+},
+"Parteien": {
+"ar": "الأحزاب",
+"en": "Parties",
+"pl": "Partie",
+"ru": "Партии",
+"tr": "Partiler",
+"uk": "Партії"
+},
+"Parteienfinanzierung": {
+"ar": "تمويل الأحزاب",
+"en": "Party financing",
+"pl": "Finansowanie partii",
+"ru": "Финансирование партий",
+"tr": "Parti finansmanı",
+"uk": "Фінансування партій"
+},
+"Passende Nachrichten": {
+"ar": "أخبار ذات صلة",
+"en": "Related news",
+"pl": "Powiązane wiadomości",
+"ru": "Связанные новости",
+"tr": "İlgili haberler",
+"uk": "Пов'язані новини"
+},
+"Person": {
+"ar": "شخص",
+"en": "Person",
+"pl": "Osoba",
+"ru": "Человек",
+"tr": "Kişi",
+"uk": "Особа"
+},
+"Personen": {
+"ar": "الأشخاص",
+"en": "People",
+"pl": "Osoby",
+"ru": "Персоны",
+"tr": "Kişiler",
+"uk": "Особи"
+},
+"Personen, die laut Lobbyregister heute für eine Organisation Interessen vertreten und früher im Bundestag, in der Bundesregierung oder in der Bundesverwaltung tätig waren. Die Angaben machen die Organisationen selbst.": {
+"ar": "أشخاص يمثلون اليوم، وفق سجل جماعات الضغط، مصالح منظمة ما، وعملوا سابقًا في البوندستاغ أو الحكومة الاتحادية أو الإدارة الاتحادية. المعلومات تقدمها المنظمات نفسها.",
+"en": "People who, according to the lobby register, now represent interests for an organisation and previously worked in the Bundestag, the federal government or the federal administration. The information is provided by the organisations themselves.",
+"pl": "Osoby, które według rejestru lobbystów reprezentują dziś interesy organizacji, a wcześniej pracowały w Bundestagu, rządzie federalnym lub administracji federalnej. Dane podają same organizacje.",
+"ru": "Люди, которые по данным реестра лоббистов сейчас представляют интересы организации, а раньше работали в бундестаге, федеральном правительстве или федеральной администрации. Данные предоставляют сами организации.",
+"tr": "Lobi siciline göre bugün bir kuruluş adına çıkar temsil eden ve daha önce Federal Mecliste, federal hükümette veya federal idarede çalışmış kişiler. Bilgileri kuruluşların kendisi veriyor.",
+"uk": "Люди, які за даними реєстру лобістів зараз представляють інтереси організації, а раніше працювали в бундестазі, федеральному уряді чи федеральній адміністрації. Дані надають самі організації."
+},
+"Pflege": {
+"ar": "الرعاية",
+"en": "Long-term care",
+"pl": "Opieka",
+"ru": "Уход",
+"tr": "Bakım",
+"uk": "Догляд"
+},
+"Politik": {
+"ar": "السياسة",
+"en": "Politics",
+"pl": "Polityka",
+"ru": "Политика",
+"tr": "Siyaset",
+"uk": "Політика"
+},
+"Positionen der Parteien": {
+"ar": "مواقف الأحزاب",
+"en": "Party positions",
+"pl": "Stanowiska partii",
+"ru": "Позиции партий",
+"tr": "Partilerin tutumları",
+"uk": "Позиції партій"
+},
+"Profil:": {
+"ar": "الملف:",
+"en": "Profile:",
+"pl": "Profil:",
+"ru": "Профиль:",
+"tr": "Profil:",
+"uk": "Профіль:"
+},
+"Programm": {
+"ar": "البرنامج",
+"en": "Manifesto",
+"pl": "Program",
+"ru": "Программа",
+"tr": "Program",
+"uk": "Програма"
+},
+"Prüfbare Angaben": {
+"ar": "معلومات قابلة للتدقيق",
+"en": "Verifiable claims",
+"pl": "Informacje do sprawdzenia",
+"ru": "Проверяемые сведения",
+"tr": "Kontrol edilebilir bilgiler",
+"uk": "Відомості, які можна перевірити"
+},
+"Prüfung vorschlagen": {
+"ar": "اقترح تدقيقًا",
+"en": "Suggest a check",
+"pl": "Zaproponuj weryfikację",
+"ru": "Предложить проверку",
+"tr": "Kontrol öner",
+"uk": "Запропонувати перевірку"
+},
+"Quelle nicht auffindbar": {
+"ar": "المصدر غير موجود",
+"en": "source not found",
+"pl": "nie znaleziono źródła",
+"ru": "источник не найден",
+"tr": "kaynak bulunamadı",
+"uk": "джерело не знайдено"
+},
+"Quelle:": {
+"ar": "المصدر:",
+"en": "Source:",
+"pl": "Źródło:",
+"ru": "Источник:",
+"tr": "Kaynak:",
+"uk": "Джерело:"
+},
+"Quelle: Lobbyregister des Deutschen Bundestages. Zur Einordnung, ohne Aussage über Wirkung.": {
+"ar": "المصدر: سجل جماعات الضغط في البوندستاغ الألماني. للتوضيح، دون حكم على الأثر.",
+"en": "Source: lobby register of the German Bundestag. For context, without any claim about effect.",
+"pl": "Źródło: rejestr lobbystów Bundestagu. Dla kontekstu, bez twierdzeń o skutkach.",
+"ru": "Источник: реестр лоббистов бундестага. Для контекста, без утверждений о влиянии.",
+"tr": "Kaynak: Alman Federal Meclisi lobi sicili. Bağlam için; etki hakkında bir iddia yok.",
+"uk": "Джерело: реєстр лобістів бундестагу. Для контексту, без тверджень про вплив."
+},
+"Quellen": {
+"ar": "المصادر",
+"en": "Sources",
+"pl": "Źródła",
+"ru": "Источники",
+"tr": "Kaynaklar",
+"uk": "Джерела"
+},
+"Rechte Dritter": {
+"ar": "حقوق الغير",
+"en": "third-party rights",
+"pl": "prawa osób trzecich",
+"ru": "права третьих лиц",
+"tr": "üçüncü kişilerin hakları",
+"uk": "права третіх осіб"
+},
+"Religion & Zivilgesellschaft": {
+"ar": "الدين والمجتمع المدني",
+"en": "Religion & civil society",
+"pl": "Religia i społeczeństwo obywatelskie",
+"ru": "Религия и гражданское общество",
+"tr": "Din ve sivil toplum",
+"uk": "Релігія і громадянське суспільство"
+},
+"Rente": {
+"ar": "التقاعد",
+"en": "Pensions",
+"pl": "Emerytury",
+"ru": "Пенсии",
+"tr": "Emeklilik",
+"uk": "Пенсії"
+},
+"Ressorts": {
+"ar": "الأقسام",
+"en": "Sections",
+"pl": "Działy",
+"ru": "Рубрики",
+"tr": "Bölümler",
+"uk": "Рубрики"
+},
+"Rückmeldung": {
+"ar": "ملاحظات",
+"en": "Feedback",
+"pl": "Opinia",
+"ru": "Обратная связь",
+"tr": "Geri bildirim",
+"uk": "Відгук"
+},
+"Rüstungsexporte & Militärhilfe": {
+"ar": "صادرات الأسلحة والمساعدات العسكرية",
+"en": "Arms exports & military aid",
+"pl": "Eksport broni i pomoc wojskowa",
+"ru": "Экспорт оружия и военная помощь",
+"tr": "Silah ihracatı ve askeri yardım",
+"uk": "Експорт зброї та військова допомога"
+},
+"Sanktionen": {
+"ar": "العقوبات",
+"en": "Sanctions",
+"pl": "Sankcje",
+"ru": "Санкции",
+"tr": "Yaptırımlar",
+"uk": "Санкції"
+},
+"Schließen": {
+"ar": "إغلاق",
+"en": "Close",
+"pl": "Zamknij",
+"ru": "Закрыть",
+"tr": "Kapat",
+"uk": "Закрити"
+},
+"Schuldenbremse": {
+"ar": "كابح الديون",
+"en": "Debt brake",
+"pl": "Hamulec zadłużenia",
+"ru": "Долговой тормоз",
+"tr": "Borç freni",
+"uk": "Боргове гальмо"
+},
+"Schule & Kita": {
+"ar": "المدارس ورياض الأطفال",
+"en": "Schools & childcare",
+"pl": "Szkoły i przedszkola",
+"ru": "Школы и детсады",
+"tr": "Okul ve kreş",
+"uk": "Школи та дитсадки"
+},
+"Schulen, Lokalzeitungen und Blogs können die Suche „Deine Abgeordneten“ einbetten.": {
+"ar": "يمكن للمدارس والصحف المحلية والمدونات تضمين البحث «نوابك».",
+"en": "Schools, local newspapers and blogs can embed the “Your MPs” search.",
+"pl": "Szkoły, lokalne gazety i blogi mogą osadzić wyszukiwarkę „Twoi posłowie”.",
+"ru": "Школы, местные газеты и блоги могут встроить поиск «Ваши депутаты».",
+"tr": "Okullar, yerel gazeteler ve bloglar “Milletvekilleriniz” aramasını yerleştirebilir.",
+"uk": "Школи, місцеві газети та блоги можуть вбудувати пошук «Ваші депутати»."
+},
+"Schwangerschaftsabbruch": {
+"ar": "الإجهاض",
+"en": "Abortion",
+"pl": "Aborcja",
+"ru": "Аборты",
+"tr": "Kürtaj",
+"uk": "Аборти"
+},
+"Seite vorlesen": {
+"ar": "قراءة الصفحة بصوت",
+"en": "Read page aloud",
+"pl": "Czytaj stronę na głos",
+"ru": "Озвучить страницу",
+"tr": "Sayfayı sesli oku",
+"uk": "Озвучити сторінку"
+},
+"Sicherheit & Verteidigung": {
+"ar": "الأمن والدفاع",
+"en": "Security & defence",
+"pl": "Bezpieczeństwo i obrona",
+"ru": "Безопасность и оборона",
+"tr": "Güvenlik ve savunma",
+"uk": "Безпека і оборона"
+},
+"Sitzungswoche im Bundestag": {
+"ar": "أسبوع جلسات البوندستاغ",
+"en": "Bundestag sitting week",
+"pl": "Tydzień posiedzeń Bundestagu",
+"ru": "Неделя заседаний бундестага",
+"tr": "Federal Meclis oturum haftası",
+"uk": "Тиждень засідань бундестагу"
+},
+"So arbeitet Faktenlage": {
+"ar": "كيف يعمل Faktenlage",
+"en": "How Faktenlage works",
+"pl": "Jak działa Faktenlage",
+"ru": "Как работает Faktenlage",
+"tr": "Faktenlage nasıl çalışır",
+"uk": "Як працює Faktenlage"
+},
+"So haben die Fraktionen gestimmt": {
+"ar": "كيف صوتت الكتل",
+"en": "How the parliamentary groups voted",
+"pl": "Jak głosowały kluby",
+"ru": "Как голосовали фракции",
+"tr": "Meclis grupları nasıl oy verdi",
+"uk": "Як голосували фракції"
+},
+"Sortiert nach dem, was gerade bewegt: Nachrichten der letzten 14 Tage, Aussagen im Bundestag, laufende Gesetze.": {
+"ar": "مرتبة حسب ما يشغل الآن: أخبار آخر 14 يومًا، تصريحات في البوندستاغ، قوانين جارية.",
+"en": "Sorted by what is moving right now: news from the last 14 days, statements in the Bundestag, ongoing laws.",
+"pl": "Posortowane według tego, co teraz porusza: wiadomości z ostatnich 14 dni, wypowiedzi w Bundestagu, trwające ustawy.",
+"ru": "Отсортировано по актуальности: новости за последние 14 дней, высказывания в бундестаге, текущие законы.",
+"tr": "Şu anda gündemde olana göre sıralandı: son 14 günün haberleri, Federal Meclisteki açıklamalar, süren yasalar.",
+"uk": "Відсортовано за актуальністю: новини за останні 14 днів, висловлювання в бундестазі, поточні закони."
+},
+"Spende und Lobby": {
+"ar": "التبرع والضغط",
+"en": "Donation and lobbying",
+"pl": "Darowizny i lobbing",
+"ru": "Пожертвования и лоббизм",
+"tr": "Bağış ve lobi",
+"uk": "Пожертви і лобізм"
+},
+"Spende und Lobbyarbeit zum selben Gesetz": {
+"ar": "تبرع وضغط بشأن القانون نفسه",
+"en": "Donation and lobbying on the same law",
+"pl": "Darowizna i lobbing w sprawie tej samej ustawy",
+"ru": "Пожертвование и лоббизм по одному закону",
+"tr": "Aynı yasa için bağış ve lobicilik",
+"uk": "Пожертва і лобіювання щодо того самого закону"
+},
+"Sprache": {
+"ar": "اللغة",
+"en": "Language",
+"pl": "Język",
+"ru": "Язык",
+"tr": "Dil",
+"uk": "Мова"
+},
+"Sprache der Inhalte": {
+"ar": "لغة المحتوى",
+"en": "Content language",
+"pl": "Język treści",
+"ru": "Язык содержания",
+"tr": "İçerik dili",
+"uk": "Мова змісту"
+},
+"Spricht am meisten über": {
+"ar": "يتحدث أكثر عن",
+"en": "Talks most about",
+"pl": "Najczęściej mówi o",
+"ru": "Чаще всего говорит о",
+"tr": "En çok konuştuğu konular",
+"uk": "Найчастіше говорить про"
+},
+"Später ({n})": {
+"ar": "لاحقًا ({n})",
+"en": "Later ({n})",
+"pl": "Później ({n})",
+"ru": "Позже ({n})",
+"tr": "Daha sonra ({n})",
+"uk": "Пізніше ({n})"
+},
+"Staat & Demokratie": {
+"ar": "الدولة والديمقراطية",
+"en": "State & democracy",
+"pl": "Państwo i demokracja",
+"ru": "Государство и демократия",
+"tr": "Devlet ve demokrasi",
+"uk": "Держава і демократія"
+},
+"Staatsangehörigkeit": {
+"ar": "الجنسية",
+"en": "Citizenship",
+"pl": "Obywatelstwo",
+"ru": "Гражданство",
+"tr": "Vatandaşlık",
+"uk": "Громадянство"
+},
+"Staatswohl": {
+"ar": "مصلحة الدولة",
+"en": "state interest",
+"pl": "dobro państwa",
+"ru": "интересы государства",
+"tr": "devletin yararı",
+"uk": "інтереси держави"
+},
+"Startseite": {
+"ar": "الصفحة الرئيسية",
+"en": "Front page",
+"pl": "Strona główna",
+"ru": "Главная",
+"tr": "Ana sayfa",
+"uk": "Головна"
+},
+"Steuern & Abgaben": {
+"ar": "الضرائب والرسوم",
+"en": "Taxes & levies",
+"pl": "Podatki i składki",
+"ru": "Налоги и сборы",
+"tr": "Vergiler ve kesintiler",
+"uk": "Податки і збори"
+},
+"Stimmen aus der Politik": {
+"ar": "أصوات من السياسة",
+"en": "Voices from politics",
+"pl": "Głosy polityków",
+"ru": "Голоса политиков",
+"tr": "Siyasetten sesler",
+"uk": "Голоси політиків"
+},
+"Straßen": {
+"ar": "الطرق",
+"en": "Roads",
+"pl": "Drogi",
+"ru": "Дороги",
+"tr": "Yollar",
+"uk": "Дороги"
+},
+"Stufe A": {
+"ar": "المستوى A",
+"en": "Level A",
+"pl": "Poziom A",
+"ru": "Уровень A",
+"tr": "Düzey A",
+"uk": "Рівень A"
+},
+"Stufe B": {
+"ar": "المستوى B",
+"en": "Level B",
+"pl": "Poziom B",
+"ru": "Уровень B",
+"tr": "Düzey B",
+"uk": "Рівень B"
+},
+"Stufe C": {
+"ar": "المستوى C",
+"en": "Level C",
+"pl": "Poziom C",
+"ru": "Уровень C",
+"tr": "Düzey C",
+"uk": "Рівень C"
+},
+"Stufe D": {
+"ar": "المستوى D",
+"en": "Level D",
+"pl": "Poziom D",
+"ru": "Уровень D",
+"tr": "Düzey D",
+"uk": "Рівень D"
+},
+"Suche nach Name": {
+"ar": "البحث بالاسم",
+"en": "Search by name",
+"pl": "Szukaj według nazwiska",
+"ru": "Поиск по имени",
+"tr": "İsme göre ara",
+"uk": "Пошук за ім'ям"
+},
+"Suche nach Ort": {
+"ar": "البحث بالمدينة",
+"en": "Search by town",
+"pl": "Szukaj według miejscowości",
+"ru": "Поиск по городу",
+"tr": "Yere göre ara",
+"uk": "Пошук за містом"
+},
+"Suche nach Wort, Person oder Partei": {
+"ar": "ابحث بكلمة أو شخص أو حزب",
+"en": "Search by word, person or party",
+"pl": "Szukaj według słowa, osoby lub partii",
+"ru": "Поиск по слову, человеку или партии",
+"tr": "Kelime, kişi veya partiye göre ara",
+"uk": "Пошук за словом, особою або партією"
+},
+"Suchen": {
+"ar": "بحث",
+"en": "Search",
+"pl": "Szukaj",
+"ru": "Поиск",
+"tr": "Ara",
+"uk": "Пошук"
+},
+"Technischer Fehler": {
+"ar": "خطأ تقني",
+"en": "Technical error",
+"pl": "Błąd techniczny",
+"ru": "Техническая ошибка",
+"tr": "Teknik hata",
+"uk": "Технічна помилка"
+},
+"Teilen": {
+"ar": "مشاركة",
+"en": "Share",
+"pl": "Udostępnij",
+"ru": "Поделиться",
+"tr": "Paylaş",
+"uk": "Поділитися"
+},
+"Teilweise: {x}": {
+"ar": "جزئيًا: {x}",
+"en": "Partially: {x}",
+"pl": "Częściowo: {x}",
+"ru": "Частично: {x}",
+"tr": "Kısmen: {x}",
+"uk": "Частково: {x}"
+},
+"Text erstellen": {
+"ar": "إنشاء النص",
+"en": "Create text",
+"pl": "Utwórz tekst",
+"ru": "Создать текст",
+"tr": "Metin oluştur",
+"uk": "Створити текст"
+},
+"Text zum Kopieren": {
+"ar": "نص للنسخ",
+"en": "Text to copy",
+"pl": "Tekst do skopiowania",
+"ru": "Текст для копирования",
+"tr": "Kopyalanacak metin",
+"uk": "Текст для копіювання"
+},
+"Thema": {
+"ar": "موضوع",
+"en": "Topic",
+"pl": "Temat",
+"ru": "Тема",
+"tr": "Konu",
+"uk": "Тема"
+},
+"Thema suchen": {
+"ar": "ابحث عن موضوع",
+"en": "Search topics",
+"pl": "Szukaj tematu",
+"ru": "Поиск темы",
+"tr": "Konu ara",
+"uk": "Пошук теми"
+},
+"Thema suchen, z. B. Rente": {
+"ar": "ابحث عن موضوع، مثل التقاعد",
+"en": "Search topics, e.g. pensions",
+"pl": "Szukaj tematu, np. emerytura",
+"ru": "Поиск темы, напр. пенсия",
+"tr": "Konu ara, ör. emeklilik",
+"uk": "Пошук теми, напр. пенсія"
+},
+"Themen": {
+"ar": "المواضيع",
+"en": "Topics",
+"pl": "Tematy",
+"ru": "Темы",
+"tr": "Konular",
+"uk": "Теми"
+},
+"Themensuche": {
+"ar": "البحث في المواضيع",
+"en": "Topic search",
+"pl": "Wyszukiwanie tematów",
+"ru": "Поиск тем",
+"tr": "Konu arama",
+"uk": "Пошук тем"
+},
+"Tierschutz": {
+"ar": "الرفق بالحيوان",
+"en": "Animal welfare",
+"pl": "Ochrona zwierząt",
+"ru": "Защита животных",
+"tr": "Hayvan koruma",
+"uk": "Захист тварин"
+},
+"Titelseite": {
+"ar": "الصفحة الأولى",
+"en": "Front page",
+"pl": "Strona główna",
+"ru": "Главная",
+"tr": "Ana sayfa",
+"uk": "Головна"
+},
+"Tritt in Kraft": {
+"ar": "يدخل حيز التنفيذ",
+"en": "Comes into force",
+"pl": "Wchodzi w życie",
+"ru": "Вступает в силу",
+"tr": "Yürürlüğe giriyor",
+"uk": "Набирає чинності"
+},
+"Umwelt- & Naturschutz": {
+"ar": "حماية البيئة والطبيعة",
+"en": "Environment & nature conservation",
+"pl": "Ochrona środowiska i przyrody",
+"ru": "Охрана окружающей среды и природы",
+"tr": "Çevre ve doğa koruma",
+"uk": "Охорона довкілля та природи"
+},
+"Unterschiedlich gestimmt ({n})": {
+"ar": "صوّتوا بشكل مختلف ({n})",
+"en": "Voted differently ({n})",
+"pl": "Głosowali różnie ({n})",
+"ru": "Голосовали по-разному ({n})",
+"tr": "Farklı oy ({n})",
+"uk": "Голосували по-різному ({n})"
+},
+"Verabschiedet": {
+"ar": "أُقر",
+"en": "Passed",
+"pl": "Uchwalono",
+"ru": "Принят",
+"tr": "Kabul edildi",
+"uk": "Ухвалено"
+},
+"Verbesserungsvorschlag": {
+"ar": "اقتراح",
+"en": "Suggestion",
+"pl": "Propozycja",
+"ru": "Предложение",
+"tr": "Öneri",
+"uk": "Пропозиція"
+},
+"Vergleichen": {
+"ar": "قارن",
+"en": "Compare",
+"pl": "Porównaj",
+"ru": "Сравнить",
+"tr": "Karşılaştır",
+"uk": "Порівняти"
+},
+"Verkündet": {
+"ar": "صدر",
+"en": "Promulgated",
+"pl": "Ogłoszono",
+"ru": "Обнародован",
+"tr": "Yayımlandı",
+"uk": "Оприлюднено"
+},
+"Verkündet, in Kraft ({n})": {
+"ar": "صدرت، نافذة ({n})",
+"en": "Promulgated, in force ({n})",
+"pl": "Ogłoszone, obowiązujące ({n})",
+"ru": "Обнародованы, в силе ({n})",
+"tr": "Yayımlandı, yürürlükte ({n})",
+"uk": "Оприлюднені, чинні ({n})"
+},
+"Verlauf": {
+"ar": "السجل",
+"en": "History",
+"pl": "Przebieg",
+"ru": "История",
+"tr": "Geçmiş",
+"uk": "Історія"
+},
+"Verwaltung & Bürokratie": {
+"ar": "الإدارة والبيروقراطية",
+"en": "Administration & bureaucracy",
+"pl": "Administracja i biurokracja",
+"ru": "Управление и бюрократия",
+"tr": "İdare ve bürokrasi",
+"uk": "Управління і бюрократія"
+},
+"Von vorn beginnen": {
+"ar": "ابدأ من جديد",
+"en": "Start over",
+"pl": "Zacznij od nowa",
+"ru": "Начать заново",
+"tr": "Baştan başla",
+"uk": "Почати заново"
+},
+"Vorgänge im Bundestag": {
+"ar": "إجراءات في البوندستاغ",
+"en": "Bundestag proceedings",
+"pl": "postępowań w Bundestagu",
+"ru": "дел в бундестаге",
+"tr": "Federal Meclis işlemleri",
+"uk": "справ у бундестазі"
+},
+"Vorlesen": {
+"ar": "قراءة بصوت",
+"en": "Read aloud",
+"pl": "Czytaj na głos",
+"ru": "Озвучить",
+"tr": "Sesli oku",
+"uk": "Озвучити"
+},
+"Vorschau": {
+"ar": "معاينة",
+"en": "Preview",
+"pl": "Podgląd",
+"ru": "Предпросмотр",
+"tr": "Önizleme",
+"uk": "Попередній перегляд"
+},
+"Wahlkreis {n} {x}": {
+"ar": "الدائرة {n} {x}",
+"en": "Constituency {n} {x}",
+"pl": "Okręg {n} {x}",
+"ru": "Округ {n} {x}",
+"tr": "{n} numaralı seçim bölgesi {x}",
+"uk": "Округ {n} {x}"
+},
+"Wahlkreis {x}": {
+"ar": "الدائرة الانتخابية {x}",
+"en": "Constituency {x}",
+"pl": "Okręg wyborczy {x}",
+"ru": "Избирательный округ {x}",
+"tr": "Seçim bölgesi {x}",
+"uk": "Виборчий округ {x}"
+},
+"Wahlprogramme, Einordnung durch KI": {
+"ar": "البرامج الانتخابية، تصنيف بالذكاء الاصطناعي",
+"en": "election manifestos, classified by AI",
+"pl": "programy wyborcze, klasyfikacja SI",
+"ru": "предвыборные программы, классификация ИИ",
+"tr": "seçim programları, yapay zekâ ile sınıflandırıldı",
+"uk": "передвиборчі програми, класифікація ШІ"
+},
+"Wahlrecht": {
+"ar": "قانون الانتخابات",
+"en": "Electoral law",
+"pl": "Prawo wyborcze",
+"ru": "Избирательное право",
+"tr": "Seçim hukuku",
+"uk": "Виборче право"
+},
+"Warum hier:": {
+"ar": "لماذا هنا:",
+"en": "Why here:",
+"pl": "Dlaczego tutaj:",
+"ru": "Почему здесь:",
+"tr": "Neden burada:",
+"uk": "Чому тут:"
+},
+"Was Politik und Regierung selbst selten hervorheben, aus amtlichen Quellen zusammengestellt. Wertfrei: Wir stellen Tatsachen nebeneinander und sagen nichts über Gründe oder Absichten.": {
+"ar": "ما نادرًا ما تبرزه السياسة والحكومة بنفسيهما، مجمّع من مصادر رسمية. بحياد: نضع الحقائق جنبًا إلى جنب ولا نقول شيئًا عن الدوافع أو النوايا.",
+"en": "What politics and government rarely highlight themselves, compiled from official sources. Neutral: we put facts side by side and say nothing about motives or intentions.",
+"pl": "To, czego polityka i rząd same rzadko eksponują, zebrane z oficjalnych źródeł. Neutralnie: zestawiamy fakty i nie mówimy nic o motywach ani zamiarach.",
+"ru": "То, что политика и правительство сами редко подчёркивают, собрано из официальных источников. Нейтрально: мы ставим факты рядом и ничего не говорим о причинах или намерениях.",
+"tr": "Siyaset ve hükümetin kendisinin nadiren öne çıkardıkları, resmî kaynaklardan derlendi. Tarafsız: Olguları yan yana koyuyoruz, gerekçeler veya niyetler hakkında bir şey söylemiyoruz.",
+"uk": "Те, що політика й уряд самі рідко підкреслюють, зібране з офіційних джерел. Нейтрально: ми ставимо факти поруч і нічого не кажемо про причини чи наміри."
+},
+"Was Politiker dazu gesagt haben": {
+"ar": "ماذا قال السياسيون",
+"en": "What politicians said about it",
+"pl": "Co mówili politycy",
+"ru": "Что сказали политики",
+"tr": "Siyasetçiler ne dedi",
+"uk": "Що сказали політики"
+},
+"Was dagegen spricht:": {
+"ar": "ما يعارض ذلك:",
+"en": "What speaks against it:",
+"pl": "Co przemawia przeciw:",
+"ru": "Что говорит против:",
+"tr": "Aleyhine olanlar:",
+"uk": "Що свідчить проти:"
+},
+"Was ist dir aufgefallen? Bei inhaltlichen Fehlern hilft ein Link auf eine Quelle.": {
+"ar": "ماذا لاحظت؟ في أخطاء المحتوى يفيد رابط إلى مصدر.",
+"en": "What did you notice? For errors in content, a link to a source helps.",
+"pl": "Co zauważyłeś? Przy błędach w treści pomoże link do źródła.",
+"ru": "Что вы заметили? При ошибках в содержании поможет ссылка на источник.",
+"tr": "Ne dikkatinizi çekti? İçerik hatalarında bir kaynak bağlantısı yardımcı olur.",
+"uk": "Що ви помітили? У разі помилок у змісті допоможе посилання на джерело."
+},
+"Was ändert sich wann?": {
+"ar": "ما الذي يتغير ومتى؟",
+"en": "What changes when?",
+"pl": "Co i kiedy się zmienia?",
+"ru": "Что и когда меняется?",
+"tr": "Ne zaman ne değişiyor?",
+"uk": "Що і коли змінюється?"
+},
+"Weg des Gesetzes": {
+"ar": "مسار القانون",
+"en": "Path of the law",
+"pl": "Droga ustawy",
+"ru": "Путь закона",
+"tr": "Yasanın süreci",
+"uk": "Шлях закону"
+},
+"Wehrdienst": {
+"ar": "الخدمة العسكرية",
+"en": "Military service",
+"pl": "Służba wojskowa",
+"ru": "Воинская служба",
+"tr": "Askerlik hizmeti",
+"uk": "Військова служба"
+},
+"Weitere Meldungen": {
+"ar": "مزيد من الأخبار",
+"en": "More reports",
+"pl": "Więcej wiadomości",
+"ru": "Другие сообщения",
+"tr": "Diğer haberler",
+"uk": "Інші повідомлення"
+},
+"Weitere Nachrichten ({n})": {
+"ar": "أخبار أخرى ({n})",
+"en": "More news ({n})",
+"pl": "Więcej wiadomości ({n})",
+"ru": "Другие новости ({n})",
+"tr": "Diğer haberler ({n})",
+"uk": "Інші новини ({n})"
+},
+"Weitere Stimmen ({n})": {
+"ar": "أصوات أخرى ({n})",
+"en": "More voices ({n})",
+"pl": "Więcej głosów ({n})",
+"ru": "Другие голоса ({n})",
+"tr": "Diğer sesler ({n})",
+"uk": "Інші голоси ({n})"
+},
+"Weitere Vorgänge ({n})": {
+"ar": "إجراءات أخرى ({n})",
+"en": "More proceedings ({n})",
+"pl": "Inne postępowania ({n})",
+"ru": "Другие процедуры ({n})",
+"tr": "Diğer işlemler ({n})",
+"uk": "Інші процедури ({n})"
+},
+"Weitere Zusammenhänge": {
+"ar": "روابط أخرى",
+"en": "Further connections",
+"pl": "Dalsze powiązania",
+"ru": "Другие связи",
+"tr": "Diğer bağlantılar",
+"uk": "Інші зв'язки"
+},
+"Weitere anzeigen": {
+"ar": "عرض المزيد",
+"en": "Show more",
+"pl": "Pokaż więcej",
+"ru": "Показать ещё",
+"tr": "Daha fazla göster",
+"uk": "Показати більше"
+},
+"Weitere {a} von {b}": {
+"ar": "{a} أخرى من {b}",
+"en": "{a} more of {b}",
+"pl": "Kolejne {a} z {b}",
+"ru": "Ещё {a} из {b}",
+"tr": "{b} içinden {a} tane daha",
+"uk": "Ще {a} з {b}"
+},
+"Wie der Stand bestimmt wird": {
+"ar": "كيف تُحدَّد الحالة",
+"en": "How the status is determined",
+"pl": "Jak ustalany jest stan",
+"ru": "Как определяется статус",
+"tr": "Durum nasıl belirleniyor",
+"uk": "Як визначається статус"
+},
+"Wie die Ministerien Anfragen beantworten, wer aus Politik und Verwaltung in die Lobbyarbeit wechselt und bei welchen Zusagen das Geld sinkt.": {
+"ar": "كيف تجيب الوزارات على الاستجوابات، ومن ينتقل من السياسة والإدارة إلى الضغط، وفي أي الوعود ينخفض المال.",
+"en": "How ministries answer inquiries, who moves from politics and administration into lobbying, and for which pledges the money is falling.",
+"pl": "Jak ministerstwa odpowiadają na zapytania, kto przechodzi z polityki i administracji do lobbingu i przy których obietnicach maleją pieniądze.",
+"ru": "Как министерства отвечают на запросы, кто переходит из политики и администрации в лоббизм и по каким обещаниям сокращаются деньги.",
+"tr": "Bakanlıkların soru önergelerini nasıl yanıtladığı, kimin siyaset ve yönetimden lobiciliğe geçtiği ve hangi vaatlerde paranın azaldığı.",
+"uk": "Як міністерства відповідають на запити, хто переходить з політики та адміністрації в лобізм і за якими обіцянками зменшуються гроші."
+},
+"Wie die Regierung Anfragen beantwortet": {
+"ar": "كيف تجيب الحكومة على الاستجوابات",
+"en": "How the government answers inquiries",
+"pl": "Jak rząd odpowiada na zapytania",
+"ru": "Как правительство отвечает на запросы",
+"tr": "Hükümet soru önergelerini nasıl yanıtlıyor",
+"uk": "Як уряд відповідає на запити"
+},
+"Wie die Themen ausgewählt werden": {
+"ar": "كيف تُختار المواضيع",
+"en": "How topics are selected",
+"pl": "Jak wybierane są tematy",
+"ru": "Как выбираются темы",
+"tr": "Konular nasıl seçiliyor",
+"uk": "Як обираються теми"
+},
+"Wie hättest du abgestimmt?": {
+"ar": "كيف كنت ستصوت؟",
+"en": "How would you have voted?",
+"pl": "Jak byś zagłosował(a)?",
+"ru": "Как бы вы проголосовали?",
+"tr": "Sen nasıl oy verirdin?",
+"uk": "Як би ви проголосували?"
+},
+"Wie viele der drei Mediengruppen berichten": {
+"ar": "كم من مجموعات الإعلام الثلاث تنقل الخبر",
+"en": "How many of the three media groups report",
+"pl": "Ile z trzech grup mediów informuje",
+"ru": "Сколько из трёх групп СМИ сообщают",
+"tr": "Üç medya grubundan kaçı haber yapıyor",
+"uk": "Скільки з трьох груп ЗМІ повідомляють"
+},
+"Wie viele verschiedene Medien berichten": {
+"ar": "كم وسيلة إعلام مختلفة تنقل الخبر",
+"en": "How many different outlets report",
+"pl": "Ile różnych mediów informuje",
+"ru": "Сколько разных СМИ сообщают",
+"tr": "Kaç farklı medya kuruluşu haber yapıyor",
+"uk": "Скільки різних ЗМІ повідомляють"
+},
+"Wir speichern keine IP-Adressen. Gemeldete inhaltliche Fehler und ihre Korrektur werden offen gezählt.": {
+"ar": "لا نخزّن عناوين IP. تُحصى أخطاء المحتوى المُبلّغ عنها وتصحيحاتها علنًا.",
+"en": "We do not store IP addresses. Reported errors in content and their correction are counted openly.",
+"pl": "Nie przechowujemy adresów IP. Zgłoszone błędy w treści i ich poprawki są jawnie liczone.",
+"ru": "Мы не храним IP-адреса. Сообщённые ошибки в содержании и их исправления открыто подсчитываются.",
+"tr": "IP adreslerini saklamıyoruz. Bildirilen içerik hataları ve düzeltmeleri açıkça sayılır.",
+"uk": "Ми не зберігаємо IP-адреси. Повідомлені помилки у змісті та їх виправлення відкрито підраховуються."
+},
+"Wirtschaft & Finanzen": {
+"ar": "الاقتصاد والمالية",
+"en": "Economy & finance",
+"pl": "Gospodarka i finanse",
+"ru": "Экономика и финансы",
+"tr": "Ekonomi ve finans",
+"uk": "Економіка і фінанси"
+},
+"Wissen": {
+"ar": "العلوم",
+"en": "Science",
+"pl": "Nauka",
+"ru": "Наука",
+"tr": "Bilim",
+"uk": "Наука"
+},
+"Wohnen & Mieten": {
+"ar": "السكن والإيجارات",
+"en": "Housing & rents",
+"pl": "Mieszkania i czynsze",
+"ru": "Жильё и аренда",
+"tr": "Konut ve kiralar",
+"uk": "Житло та оренда"
+},
+"Wohnort eingeben – du siehst, wer deinen Wahlkreis im Bundestag vertritt, wie diese Personen abgestimmt haben und was sie gesagt haben.": {
+"ar": "أدخل مكان سكنك – سترى من يمثل دائرتك في البوندستاغ، وكيف صوّتوا، وماذا قالوا.",
+"en": "Enter where you live – you will see who represents your constituency in the Bundestag, how they voted and what they said.",
+"pl": "Wpisz miejsce zamieszkania – zobaczysz, kto reprezentuje Twój okręg w Bundestagu, jak głosował i co mówił.",
+"ru": "Введите место жительства – вы увидите, кто представляет ваш округ в бундестаге, как эти люди голосовали и что говорили.",
+"tr": "Oturduğunuz yeri girin – seçim bölgenizi Federal Mecliste kimin temsil ettiğini, nasıl oy verdiklerini ve ne söylediklerini görürsünüz.",
+"uk": "Введіть місце проживання – побачите, хто представляє ваш округ у бундестазі, як ці люди голосували і що казали."
+},
+"Wortlaut in Interview/Rede": {
+"ar": "النص الحرفي في مقابلة/خطاب",
+"en": "exact wording in interview/speech",
+"pl": "dosłownie w wywiadzie/przemówieniu",
+"ru": "дословно в интервью/речи",
+"tr": "röportaj/konuşmada tam ifade",
+"uk": "дослівно в інтерв'ю/промові"
+},
+"Worum geht es?": {
+"ar": "ما الموضوع؟",
+"en": "What is it about?",
+"pl": "Czego dotyczy?",
+"ru": "О чём речь?",
+"tr": "Konu nedir?",
+"uk": "Про що йдеться?"
+},
+"Zahl der Meldungen (Lokalteil)": {
+"ar": "عدد الأخبار (القسم المحلي)",
+"en": "Number of reports (local section)",
+"pl": "Liczba wiadomości (dział lokalny)",
+"ru": "Число сообщений (местный раздел)",
+"tr": "Haber sayısı (yerel bölüm)",
+"uk": "Кількість повідомлень (місцевий розділ)"
+},
+"Zitat: jüngste erfasste Aussage zum Ereignis.": {
+"ar": "الاقتباس: أحدث تصريح مسجل حول الحدث.",
+"en": "Quote: latest recorded statement on the event.",
+"pl": "Cytat: ostatnia odnotowana wypowiedź o wydarzeniu.",
+"ru": "Цитата: последнее зафиксированное высказывание о событии.",
+"tr": "Alıntı: olayla ilgili kaydedilen en son açıklama.",
+"uk": "Цитата: останнє зафіксоване висловлювання про подію."
+},
+"Zitatanfang kopieren": {
+"ar": "انسخ بداية الاقتباس",
+"en": "Copy start of quote",
+"pl": "Kopiuj początek cytatu",
+"ru": "Скопировать начало цитаты",
+"tr": "Alıntının başını kopyala",
+"uk": "Копіювати початок цитати"
+},
+"Zum Herunterladen (CSV):": {
+"ar": "للتنزيل (CSV):",
+"en": "To download (CSV):",
+"pl": "Do pobrania (CSV):",
+"ru": "Для скачивания (CSV):",
+"tr": "İndirmek için (CSV):",
+"uk": "Для завантаження (CSV):"
+},
+"Zum Inhalt springen": {
+"ar": "انتقل إلى المحتوى",
+"en": "Skip to content",
+"pl": "Przejdź do treści",
+"ru": "Перейти к содержанию",
+"tr": "İçeriğe geç",
+"uk": "Перейти до змісту"
+},
+"Zuordnung der Gesetze zu Themen automatisch über Titel, Sachgebiet und Schlagworte des Bundestags.": {
+"ar": "تُربط القوانين بالمواضيع تلقائيًا عبر العناوين والمجالات والكلمات المفتاحية للبوندستاغ.",
+"en": "Laws are assigned to topics automatically via the Bundestag's titles, subject areas and keywords.",
+"pl": "Ustawy są przypisywane do tematów automatycznie na podstawie tytułów, dziedzin i słów kluczowych Bundestagu.",
+"ru": "Законы распределяются по темам автоматически по названиям, предметным областям и ключевым словам бундестага.",
+"tr": "Yasalar, Federal Meclisin başlıkları, konu alanları ve anahtar kelimeleriyle konulara otomatik atanır.",
+"uk": "Закони прив'язуються до тем автоматично за назвами, предметними галузями та ключовими словами бундестагу."
+},
+"Zuordnung über die Lage der Postleitzahl (GeoNames, CC BY 4.0). An Wahlkreisgrenzen kann sie abweichen.": {
+"ar": "التعيين بحسب موقع الرمز البريدي (GeoNames، CC BY 4.0). قد يختلف عند حدود الدوائر.",
+"en": "Assigned by the location of the postcode (GeoNames, CC BY 4.0). It may differ near constituency borders.",
+"pl": "Przypisanie według położenia kodu pocztowego (GeoNames, CC BY 4.0). Na granicach okręgów może się różnić.",
+"ru": "Привязка по расположению индекса (GeoNames, CC BY 4.0). У границ округов возможны отклонения.",
+"tr": "Posta kodunun konumuna göre atanır (GeoNames, CC BY 4.0). Seçim bölgesi sınırlarında farklılık olabilir.",
+"uk": "Прив'язка за розташуванням індексу (GeoNames, CC BY 4.0). На межах округів можливі відхилення."
+},
+"Zur Einordnung": {
+"ar": "للتوضيح",
+"en": "For context",
+"pl": "Dla kontekstu",
+"ru": "Для контекста",
+"tr": "Bağlam için",
+"uk": "Для контексту"
+},
+"Zur Startseite": {
+"ar": "إلى الصفحة الرئيسية",
+"en": "To the front page",
+"pl": "Do strony głównej",
+"ru": "На главную",
+"tr": "Ana sayfaya",
+"uk": "На головну"
+},
+"Zurzeit keine Fälle.": {
+"ar": "لا توجد حالات حاليًا.",
+"en": "No cases at present.",
+"pl": "Obecnie brak przypadków.",
+"ru": "Сейчас случаев нет.",
+"tr": "Şu anda vaka yok.",
+"uk": "Наразі випадків немає."
+},
+"Zurück": {
+"ar": "رجوع",
+"en": "Back",
+"pl": "Wstecz",
+"ru": "Назад",
+"tr": "Geri",
+"uk": "Назад"
+},
+"Zurückgezogen": {
+"ar": "سُحب",
+"en": "Withdrawn",
+"pl": "Wycofano",
+"ru": "Отозвано",
+"tr": "Geri çekildi",
+"uk": "Відкликано"
+},
+"Zurückweisung des Einspruchs": {
+"ar": "رُدّ الاعتراض",
+"en": "Objection overruled",
+"pl": "Odrzucenie sprzeciwu",
+"ru": "Возражение отклонено",
+"tr": "İtiraz reddedildi",
+"uk": "Заперечення відхилено"
+},
+"Zusagen": {
+"ar": "الوعود",
+"en": "Pledges",
+"pl": "Obietnice",
+"ru": "Обещания",
+"tr": "Vaatler",
+"uk": "Обіцянки"
+},
+"Zusagen der Koalition": {
+"ar": "وعود الائتلاف",
+"en": "Coalition pledges",
+"pl": "Obietnice koalicji",
+"ru": "Обещания коалиции",
+"tr": "Koalisyon vaatleri",
+"uk": "Обіцянки коаліції"
+},
+"Zusagen im Koalitionsvertrag": {
+"ar": "وعود اتفاق الائتلاف",
+"en": "Pledges in the coalition agreement",
+"pl": "Obietnice z umowy koalicyjnej",
+"ru": "Обещания коалиционного договора",
+"tr": "Koalisyon anlaşmasındaki vaatler",
+"uk": "Обіцянки коаліційної угоди"
+},
+"Zusagen mit zugeordnetem Haushaltstitel: Der Ansatz sinkt um mindestens 25 % gegenüber dem Vorjahr, oder weniger als 80 % der Mittel wurden ausgegeben. Quelle: Bundeshaushalt und Haushaltsrechnung.": {
+"ar": "وعود مرتبطة ببند في الميزانية: ينخفض الاعتماد بنسبة 25 % على الأقل مقارنة بالعام السابق، أو أُنفق أقل من 80 % من الأموال. المصدر: الميزانية الاتحادية والحساب الختامي.",
+"en": "Pledges with an assigned budget item: the appropriation falls by at least 25 % compared with the previous year, or less than 80 % of the funds were spent. Source: federal budget and budget accounts.",
+"pl": "Obietnice z przypisaną pozycją budżetową: kwota spada o co najmniej 25 % w porównaniu z poprzednim rokiem albo wydano mniej niż 80 % środków. Źródło: budżet federalny i sprawozdanie z wykonania.",
+"ru": "Обещания с привязанной статьёй бюджета: ассигнования снижаются минимум на 25 % к предыдущему году или израсходовано менее 80 % средств. Источник: федеральный бюджет и отчёт об исполнении.",
+"tr": "Bütçe kalemi atanmış vaatler: Ödenek bir önceki yıla göre en az %25 düşüyor ya da fonların %80'inden azı harcandı. Kaynak: federal bütçe ve kesin hesap.",
+"uk": "Обіцянки з прив'язаною статтею бюджету: асигнування зменшуються щонайменше на 25 % порівняно з попереднім роком або витрачено менше 80 % коштів. Джерело: федеральний бюджет і звіт про виконання."
+},
+"Zusagen und Geld": {
+"ar": "الوعود والمال",
+"en": "Pledges and money",
+"pl": "Obietnice i pieniądze",
+"ru": "Обещания и деньги",
+"tr": "Vaatler ve para",
+"uk": "Обіцянки і гроші"
+},
+"Zusammenfassungen sind automatisch erstellt; die Auswahl folgt festen Regeln ohne KI.": {
+"ar": "تُنشأ الملخصات تلقائيًا؛ ويتبع الاختيار قواعد ثابتة دون ذكاء اصطناعي.",
+"en": "Summaries are generated automatically; the selection follows fixed rules without AI.",
+"pl": "Streszczenia powstają automatycznie; wybór odbywa się według stałych reguł, bez SI.",
+"ru": "Сводки создаются автоматически; отбор идёт по твёрдым правилам без ИИ.",
+"tr": "Özetler otomatik olarak oluşturulur; seçim yapay zekâ olmadan sabit kurallara göre yapılır.",
+"uk": "Підсумки створюються автоматично; добір іде за сталими правилами без ШІ."
+},
+"Zustimmung": {
+"ar": "موافقة",
+"en": "Consent",
+"pl": "Zgoda",
+"ru": "Согласие",
+"tr": "Onay",
+"uk": "Згода"
+},
+"Zustimmung mit Änderungsmaßgaben": {
+"ar": "موافقة مع تعديلات",
+"en": "Consent with amendments",
+"pl": "Zgoda z poprawkami",
+"ru": "Согласие с поправками",
+"tr": "Değişiklik şartıyla onay",
+"uk": "Згода з поправками"
+},
+"abonnieren (RSS)": {
+"ar": "اشترك (RSS)",
+"en": "subscribe (RSS)",
+"pl": "subskrybuj (RSS)",
+"ru": "подписаться (RSS)",
+"tr": "abone ol (RSS)",
+"uk": "підписатися (RSS)"
+},
+"amtliche Primärquelle": {
+"ar": "مصدر رسمي أولي",
+"en": "official primary source",
+"pl": "urzędowe źródło pierwotne",
+"ru": "официальный первоисточник",
+"tr": "resmî birincil kaynak",
+"uk": "офіційне першоджерело"
+},
+"an {n} von {m} Tagen berichtet": {
+"ar": "نُشر عنه في {n} من {m} أيام",
+"en": "reported on {n} of {m} days",
+"pl": "relacje przez {n} z {m} dni",
+"ru": "сообщалось {n} из {m} дней",
+"tr": "{m} günün {n} gününde haber yapıldı",
+"uk": "повідомлялося {n} з {m} днів"
+},
+"auf dem Weg · {n} in Kraft": {
+"ar": "قيد الإعداد · {n} سارية",
+"en": "in progress · {n} in force",
+"pl": "w toku · {n} w mocy",
+"ru": "в работе · {n} в силе",
+"tr": "yolda · {n} yürürlükte",
+"uk": "у роботі · {n} чинні"
+},
+"beantwortet oder verwiesen": {
+"ar": "أُجيب أو أُحيل",
+"en": "answered or referred",
+"pl": "odpowiedziano lub odesłano",
+"ru": "отвечено или перенаправлено",
+"tr": "yanıtlandı veya yönlendirildi",
+"uk": "відповіли або переадресували"
+},
+"bedingt": {
+"ar": "مشروط",
+"en": "conditional",
+"pl": "warunkowo",
+"ru": "с оговорками",
+"tr": "koşullu",
+"uk": "з застереженнями"
+},
+"dafür": {
+"ar": "مؤيد",
+"en": "in favour",
+"pl": "za",
+"ru": "за",
+"tr": "lehte",
+"uk": "за"
+},
+"dagegen": {
+"ar": "معارض",
+"en": "against",
+"pl": "przeciw",
+"ru": "против",
+"tr": "aleyhte",
+"uk": "проти"
+},
+"eher bürgerlich/wirtschaftsliberal:": {
+"ar": "محافظ/ليبرالي اقتصاديًا أكثر:",
+"en": "more conservative/economically liberal:",
+"pl": "raczej konserwatywne/wolnorynkowe:",
+"ru": "скорее консервативные/экономически либеральные:",
+"tr": "daha çok muhafazakâr/ekonomik liberal:",
+"uk": "радше консервативні/економічно ліберальні:"
+},
+"eher linksliberal:": {
+"ar": "يسار ليبرالي أكثر:",
+"en": "more left-liberal:",
+"pl": "raczej lewicowo-liberalne:",
+"ru": "скорее леволиберальные:",
+"tr": "daha çok sol liberal:",
+"uk": "радше ліволіберальні:"
+},
+"eingehalten": {
+"ar": "تم الوفاء",
+"en": "kept",
+"pl": "dotrzymana",
+"ru": "выполнено",
+"tr": "tutuldu",
+"uk": "виконано"
+},
+"eingestuft": {
+"ar": "مصنّف سريًا",
+"en": "classified",
+"pl": "niejawne",
+"ru": "засекречено",
+"tr": "gizli",
+"uk": "засекречено"
+},
+"erfasst aus Reden und Interviews": {
+"ar": "من الخطب والمقابلات",
+"en": "from speeches and interviews",
+"pl": "z przemówień i wywiadów",
+"ru": "из речей и интервью",
+"tr": "konuşma ve röportajlardan",
+"uk": "з промов та інтерв'ю"
+},
+"frei mit Quellenangabe": {
+"ar": "مجاني مع ذكر المصدر",
+"en": "free with attribution",
+"pl": "wolne z podaniem źródła",
+"ru": "свободно с указанием источника",
+"tr": "kaynak gösterilerek serbest",
+"uk": "вільно з посиланням на джерело"
+},
+"früher zum Thema geäußert, im Zeitraum bisher keine erfasste Äußerung": {
+"ar": "تحدث عن الموضوع سابقًا، ولا يوجد تصريح مسجل في هذه الفترة حتى الآن",
+"en": "commented on the topic earlier, no recorded statement in this period yet",
+"pl": "wcześniej wypowiadał(a) się w tym temacie, w tym okresie brak odnotowanych wypowiedzi",
+"ru": "ранее высказывался по теме, за этот период высказываний пока не зафиксировано",
+"tr": "konu hakkında daha önce açıklama yaptı, bu dönemde henüz kayıtlı açıklama yok",
+"uk": "раніше висловлювався на цю тему, за цей період висловлювань поки не зафіксовано"
+},
+"früher: {x}": {
+"ar": "سابقًا: {x}",
+"en": "formerly: {x}",
+"pl": "wcześniej: {x}",
+"ru": "ранее: {x}",
+"tr": "önceden: {x}",
+"uk": "раніше: {x}"
+},
+"gedeckt": {
+"ar": "مدعوم",
+"en": "supported",
+"pl": "potwierdzone",
+"ru": "подтверждено",
+"tr": "doğrulandı",
+"uk": "підтверджено"
+},
+"geprüfte Aussagen": {
+"ar": "تصريحات مدققة",
+"en": "checked statements",
+"pl": "sprawdzonych wypowiedzi",
+"ru": "проверенных заявлений",
+"tr": "kontrol edilen açıklama",
+"uk": "перевірених заяв"
+},
+"gespalten": {
+"ar": "منقسم",
+"en": "split",
+"pl": "podzieleni",
+"ru": "разделились",
+"tr": "bölünmüş",
+"uk": "розділилися"
+},
+"gleich bei {a} von {b}": {
+"ar": "متطابق في {a} من {b}",
+"en": "same in {a} of {b}",
+"pl": "tak samo w {a} z {b}",
+"ru": "совпадает в {a} из {b}",
+"tr": "{b} oylamanın {a} tanesinde aynı",
+"uk": "збігається в {a} з {b}"
+},
+"heute": {
+"ar": "اليوم",
+"en": "today",
+"pl": "dziś",
+"ru": "сегодня",
+"tr": "bugün",
+"uk": "сьогодні"
+},
+"häufigste Gründe:": {
+"ar": "أكثر الأسباب شيوعًا:",
+"en": "most common reasons:",
+"pl": "najczęstsze powody:",
+"ru": "частые причины:",
+"tr": "en sık gerekçeler:",
+"uk": "найчастіші причини:"
+},
+"in Arbeit": {
+"ar": "قيد التنفيذ",
+"en": "in progress",
+"pl": "w toku",
+"ru": "в работе",
+"tr": "sürüyor",
+"uk": "у роботі"
+},
+"in Meldungen genannt": {
+"ar": "مذكور في الأخبار",
+"en": "mentioned in reports",
+"pl": "wymieniany w doniesieniach",
+"ru": "упоминается в сообщениях",
+"tr": "haberlerde adı geçiyor",
+"uk": "згадується в повідомленнях"
+},
+"in {n} Tagen": {
+"ar": "خلال {n} أيام",
+"en": "in {n} days",
+"pl": "za {n} dni",
+"ru": "через {n} дн.",
+"tr": "{n} gün içinde",
+"uk": "через {n} дн."
+},
+"jetzt: {x} für": {
+"ar": "الآن: {x} لدى",
+"en": "now: {x} for",
+"pl": "obecnie: {x} dla",
+"ru": "сейчас: {x} в",
+"tr": "şimdi: {x} –",
+"uk": "зараз: {x} у"
+},
+"kein Antrag auf Einberufung des Vermittlungsausschusses": {
+"ar": "لا طلب لعقد لجنة الوساطة",
+"en": "no request to convene the mediation committee",
+"pl": "bez wniosku o zwołanie komisji pojednawczej",
+"ru": "без запроса о созыве согласительного комитета",
+"tr": "arabulucu komitenin toplanması talep edilmedi",
+"uk": "без запиту на скликання погоджувального комітету"
+},
+"kein direkter Bezug zum Bundestag gefunden": {
+"ar": "لم يُعثر على صلة مباشرة بالبوندستاغ",
+"en": "no direct link to the Bundestag found",
+"pl": "nie znaleziono bezpośredniego związku z Bundestagiem",
+"ru": "прямой связи с бундестагом не найдено",
+"tr": "Federal Meclisle doğrudan bağlantı bulunamadı",
+"uk": "прямого зв'язку з бундестагом не знайдено"
+},
+"keine Daten": {
+"ar": "لا بيانات",
+"en": "no data",
+"pl": "brak danych",
+"ru": "нет данных",
+"tr": "veri yok",
+"uk": "немає даних"
+},
+"keine Erkenntnisse": {
+"ar": "لا معلومات",
+"en": "no information",
+"pl": "brak informacji",
+"ru": "нет сведений",
+"tr": "bilgi yok",
+"uk": "немає відомостей"
+},
+"laufende Woche, wird täglich ergänzt": {
+"ar": "الأسبوع الجاري، يُحدَّث يوميًا",
+"en": "current week, updated daily",
+"pl": "bieżący tydzień, uzupełniany codziennie",
+"ru": "текущая неделя, обновляется ежедневно",
+"tr": "içinde bulunulan hafta, her gün güncellenir",
+"uk": "поточний тиждень, оновлюється щодня"
+},
+"laufendes Verfahren": {
+"ar": "إجراء جارٍ",
+"en": "ongoing proceedings",
+"pl": "trwające postępowanie",
+"ru": "текущее производство",
+"tr": "süren işlem",
+"uk": "поточне провадження"
+},
+"letzte 14 Tage": {
+"ar": "آخر 14 يومًا",
+"en": "last 14 days",
+"pl": "ostatnie 14 dni",
+"ru": "за 14 дней",
+"tr": "son 14 gün",
+"uk": "за 14 днів"
+},
+"meldet Lobbyarbeit zu {n} Gesetzesvorhaben": {
+"ar": "يُبلغ عن ضغط بشأن {n} مشاريع قوانين",
+"en": "reports lobbying on {n} legislative projects",
+"pl": "zgłasza lobbing w sprawie projektów ustaw: {n}",
+"ru": "сообщает о лоббировании по законопроектам: {n}",
+"tr": "{n} yasa tasarısı için lobi faaliyeti bildiriyor",
+"uk": "повідомляє про лобіювання щодо законопроєктів: {n}"
+},
+"morgen": {
+"ar": "غدًا",
+"en": "tomorrow",
+"pl": "jutro",
+"ru": "завтра",
+"tr": "yarın",
+"uk": "завтра"
+},
+"nicht abgestimmt": {
+"ar": "لم يصوّت",
+"en": "did not vote",
+"pl": "nie głosował(a)",
+"ru": "не голосовал(а)",
+"tr": "oy kullanmadı",
+"uk": "не голосував(ла)"
+},
+"nicht abgestimmt (entschuldigt)": {
+"ar": "لم يصوّت (بعذر)",
+"en": "did not vote (excused)",
+"pl": "nie głosował(a) (usprawiedliwiony)",
+"ru": "не голосовал(а) (по уважительной причине)",
+"tr": "oy kullanmadı (mazeretli)",
+"uk": "не голосував(ла) (з поважної причини)"
+},
+"nicht begonnen": {
+"ar": "لم يبدأ",
+"en": "not started",
+"pl": "nierozpoczęta",
+"ru": "не начато",
+"tr": "başlanmadı",
+"uk": "не розпочато"
+},
+"nicht gedeckt": {
+"ar": "غير مدعوم",
+"en": "not supported",
+"pl": "niepotwierdzone",
+"ru": "не подтверждено",
+"tr": "doğrulanmadı",
+"uk": "не підтверджено"
+},
+"nicht prüfbar": {
+"ar": "غير قابل للتحقق",
+"en": "not verifiable",
+"pl": "nie do sprawdzenia",
+"ru": "не проверяемо",
+"tr": "doğrulanamaz",
+"uk": "неможливо перевірити"
+},
+"nicht zuständig": {
+"ar": "غير مختص",
+"en": "not responsible",
+"pl": "brak właściwości",
+"ru": "не в компетенции",
+"tr": "yetkili değil",
+"uk": "не в компетенції"
+},
+"noch nicht entschieden": {
+"ar": "لم يُحسم بعد",
+"en": "not yet decided",
+"pl": "jeszcze nie rozstrzygnięto",
+"ru": "ещё не решено",
+"tr": "henüz karar verilmedi",
+"uk": "ще не вирішено"
+},
+"noch offen": {
+"ar": "لا يزال مفتوحًا",
+"en": "still open",
+"pl": "jeszcze otwarte",
+"ru": "пока открыто",
+"tr": "henüz açık",
+"uk": "ще відкрито"
+},
+"oeffentlich-rechtlich:": {
+"ar": "البث العام:",
+"en": "public broadcasters:",
+"pl": "nadawcy publiczni:",
+"ru": "общественные вещатели:",
+"tr": "kamu yayıncıları:",
+"uk": "суспільні мовники:"
+},
+"seit {x}": {
+"ar": "منذ {x}",
+"en": "since {x}",
+"pl": "od {x}",
+"ru": "с {x}",
+"tr": "{x} tarihinden beri",
+"uk": "з {x}"
+},
+"sonstiger Grund": {
+"ar": "سبب آخر",
+"en": "other reason",
+"pl": "inny powód",
+"ru": "другая причина",
+"tr": "diğer gerekçe",
+"uk": "інша причина"
+},
+"teilweise umgesetzt": {
+"ar": "نُفّذ جزئيًا",
+"en": "partly implemented",
+"pl": "częściowo zrealizowana",
+"ru": "частично реализовано",
+"tr": "kısmen uygulandı",
+"uk": "частково реалізовано"
+},
+"umgesetzt": {
+"ar": "نُفّذ",
+"en": "implemented",
+"pl": "zrealizowana",
+"ru": "реализовано",
+"tr": "uygulandı",
+"uk": "реалізовано"
+},
+"umgesetzt oder eingehalten": {
+"ar": "نُفذت أو التُزم بها",
+"en": "implemented or kept",
+"pl": "zrealizowano lub dotrzymano",
+"ru": "выполнено или соблюдено",
+"tr": "uygulandı veya tutuldu",
+"uk": "виконано або дотримано"
+},
+"und": {
+"ar": "و",
+"en": "and",
+"pl": "i",
+"ru": "и",
+"tr": "ve",
+"uk": "і"
+},
+"und {n} weitere Abstimmungen dazu": {
+"ar": "و{n} عمليات تصويت أخرى بشأنه",
+"en": "and {n} more votes on this",
+"pl": "i jeszcze głosowania w tej sprawie: {n}",
+"ru": "и ещё голосований по теме: {n}",
+"tr": "ve bununla ilgili {n} oylama daha",
+"uk": "і ще голосувань щодо цього: {n}"
+},
+"ungeprüft – nur Zahlen": {
+"ar": "غير مُدقق – أرقام فقط",
+"en": "unchecked – figures only",
+"pl": "niesprawdzone – tylko liczby",
+"ru": "не проверено – только цифры",
+"tr": "kontrol edilmedi – yalnızca rakamlar",
+"uk": "не перевірено – лише цифри"
+},
+"unklar": {
+"ar": "غير واضح",
+"en": "unclear",
+"pl": "niejasne",
+"ru": "неясно",
+"tr": "belirsiz",
+"uk": "неясно"
+},
+"unzumutbarer Aufwand": {
+"ar": "جهد غير معقول",
+"en": "unreasonable effort",
+"pl": "nadmierny nakład pracy",
+"ru": "чрезмерные затраты",
+"tr": "makul olmayan çaba",
+"uk": "надмірні витрати"
+},
+"verkündet {x}": {
+"ar": "صدر {x}",
+"en": "promulgated {x}",
+"pl": "ogłoszona {x}",
+"ru": "обнародован {x}",
+"tr": "yayımlandı {x}",
+"uk": "оприлюднено {x}"
+},
+"verkürzt": {
+"ar": "مبتسر",
+"en": "oversimplified",
+"pl": "uproszczone",
+"ru": "упрощено",
+"tr": "eksik",
+"uk": "спрощено"
+},
+"verkürzt/zugespitzt": {
+"ar": "مبتسر/مبالغ فيه",
+"en": "oversimplified/exaggerated",
+"pl": "uproszczone/przesadzone",
+"ru": "упрощено/преувеличено",
+"tr": "eksik/abartılı",
+"uk": "спрощено/перебільшено"
+},
+"verweigert": {
+"ar": "رُفض",
+"en": "refused",
+"pl": "odmowa",
+"ru": "отказано",
+"tr": "reddedildi",
+"uk": "відмовлено"
+},
+"von {n}": {
+"ar": "من {n}",
+"en": "of {n}",
+"pl": "z {n}",
+"ru": "из {n}",
+"tr": "/ {n}",
+"uk": "з {n}"
+},
+"von {n} umgesetzt oder eingehalten": {
+"ar": "من {n} نُفذت أو التُزم بها",
+"en": "of {n} implemented or kept",
+"pl": "z {n} zrealizowano lub dotrzymano",
+"ru": "из {n} выполнено или соблюдено",
+"tr": "/ {n} uygulandı veya tutuldu",
+"uk": "з {n} виконано або дотримано"
+},
+"zitiert in:": {
+"ar": "مقتبس في:",
+"en": "quoted in:",
+"pl": "cytowany w:",
+"ru": "цитируется в:",
+"tr": "alıntılandığı yer:",
+"uk": "цитується в:"
+},
+"zugespitzt": {
+"ar": "مبالغ فيه",
+"en": "exaggerated",
+"pl": "przesadzone",
+"ru": "преувеличено",
+"tr": "abartılı",
+"uk": "перебільшено"
+},
+"zurzeit ruhig": {
+"ar": "هادئ حاليًا",
+"en": "quiet at present",
+"pl": "obecnie spokojnie",
+"ru": "сейчас спокойно",
+"tr": "şu anda sakin",
+"uk": "наразі спокійно"
+},
+"{a} Antworten auf Kleine Anfragen dieser Wahlperiode, {b} Einzelfragen. Anteile ab {c} Fragen, mit Unsicherheitsspanne.": {
+"ar": "{a} إجابة على استجوابات صغيرة في هذه الدورة التشريعية، {b} سؤالًا منفردًا. النسب ابتداءً من {c} سؤالًا، مع هامش عدم اليقين.",
+"en": "{a} answers to minor interpellations in this legislative term, {b} individual questions. Shares from {c} questions, with margin of uncertainty.",
+"pl": "{a} odpowiedzi na małe interpelacje w tej kadencji, {b} pojedynczych pytań. Udziały od {c} pytań, z marginesem niepewności.",
+"ru": "{a} ответов на малые запросы в этом созыве, {b} отдельных вопросов. Доли от {c} вопросов, с погрешностью.",
+"tr": "Bu yasama döneminde küçük soru önergelerine {a} yanıt, {b} tekil soru. Oranlar {c} sorudan itibaren, belirsizlik aralığıyla.",
+"uk": "{a} відповідей на малі запити в цьому скликанні, {b} окремих питань. Частки від {c} питань, з похибкою."
+},
+"{a} von {b} Medien berichten": {
+"ar": "{a} من {b} وسائل إعلام تنشر",
+"en": "{a} of {b} outlets report",
+"pl": "Informuje {a} z {b} mediów",
+"ru": "Сообщают {a} из {b} СМИ",
+"tr": "{b} medya kuruluşundan {a} tanesi haber yapıyor",
+"uk": "Повідомляють {a} з {b} ЗМІ"
+},
+"{a}: nur {x} der Mittel ausgegeben ({y})": {
+"ar": "{a}: أُنفق {x} فقط من الأموال ({y})",
+"en": "{a}: only {x} of funds spent ({y})",
+"pl": "{a}: wydano tylko {x} środków ({y})",
+"ru": "{a}: израсходовано лишь {x} средств ({y})",
+"tr": "{a}: ödeneğin yalnızca {x} kadarı harcandı ({y})",
+"uk": "{a}: витрачено лише {x} коштів ({y})"
+},
+"{n} Abstimmungen": {
+"ar": "{n} تصويتات",
+"en": "{n} votes",
+"pl": {
+"few": "{n} głosowania",
+"many": "{n} głosowań",
+"one": "{n} głosowanie"
+},
+"ru": {
+"few": "{n} голосования",
+"many": "{n} голосований",
+"one": "{n} голосование"
+},
+"tr": "{n} oylama",
+"uk": {
+"few": "{n} голосування",
+"many": "{n} голосувань",
+"one": "{n} голосування"
+}
+},
+"{n} Aussagen": {
+"ar": "{n} تصريحات",
+"en": "{n} statements",
+"pl": "Wypowiedzi: {n}",
+"ru": "Высказываний: {n}",
+"tr": "{n} açıklama",
+"uk": "Висловлювань: {n}"
+},
+"{n} Aussagen von Politikern": {
+"ar": "{n} تصريحات لسياسيين",
+"en": "{n} statements by politicians",
+"pl": {
+"few": "{n} wypowiedzi polityków",
+"many": "{n} wypowiedzi polityków",
+"one": "{n} wypowiedź polityków"
+},
+"ru": {
+"few": "{n} высказывания политиков",
+"many": "{n} высказываний политиков",
+"one": "{n} высказывание политиков"
+},
+"tr": "Siyasetçilerden {n} açıklama",
+"uk": {
+"few": "{n} висловлювання політиків",
+"many": "{n} висловлювань політиків",
+"one": "{n} висловлювання політиків"
+}
+},
+"{n} Fragen": {
+"ar": "{n} أسئلة",
+"en": "{n} questions",
+"pl": "Pytania: {n}",
+"ru": "Вопросов: {n}",
+"tr": "{n} soru",
+"uk": "Питань: {n}"
+},
+"{n} Geschichten seit {x}": {
+"ar": "{n} قصص منذ {x}",
+"en": "{n} stories since {x}",
+"pl": "Historie od {x}: {n}",
+"ru": "Историй с {x}: {n}",
+"tr": "{x} tarihinden bu yana {n} haber",
+"uk": "Історій з {x}: {n}"
+},
+"{n} Geschichten zum Ereignis": {
+"ar": "{n} قصص عن الحدث",
+"en": "{n} stories on this event",
+"pl": {
+"few": "{n} materiały o wydarzeniu",
+"many": "{n} materiałów o wydarzeniu",
+"one": "{n} materiał o wydarzeniu"
+},
+"ru": {
+"few": "{n} материала о событии",
+"many": "{n} материалов о событии",
+"one": "{n} материал о событии"
+},
+"tr": "Bu olayla ilgili {n} haber",
+"uk": {
+"few": "{n} матеріали про подію",
+"many": "{n} матеріалів про подію",
+"one": "{n} матеріал про подію"
+}
+},
+"{n} Gesetze auf dem Weg": {
+"ar": "{n} قوانين قيد الإعداد",
+"en": "{n} laws in progress",
+"pl": "Ustawy w toku: {n}",
+"ru": "Законов в процессе: {n}",
+"tr": "Süreçte {n} yasa",
+"uk": "Законів у процесі: {n}"
+},
+"{n} Koalitionszusagen": {
+"ar": "{n} وعود ائتلافية",
+"en": "{n} coalition pledges",
+"pl": {
+"few": "{n} obietnice koalicji",
+"many": "{n} obietnic koalicji",
+"one": "{n} obietnica koalicji"
+},
+"ru": {
+"few": "{n} обещания коалиции",
+"many": "{n} обещаний коалиции",
+"one": "{n} обещание коалиции"
+},
+"tr": "{n} koalisyon vaadi",
+"uk": {
+"few": "{n} обіцянки коаліції",
+"many": "{n} обіцянок коаліції",
+"one": "{n} обіцянка коаліції"
+}
+},
+"{n} Medien": {
+"ar": "{n} وسائل إعلام",
+"en": "{n} outlets",
+"pl": {
+"few": "{n} media",
+"many": "{n} mediów",
+"one": "{n} medium"
+},
+"ru": {
+"few": "{n} СМИ",
+"many": "{n} СМИ",
+"one": "{n} СМИ"
+},
+"tr": "{n} medya",
+"uk": {
+"few": "{n} ЗМІ",
+"many": "{n} ЗМІ",
+"one": "{n} ЗМІ"
+}
+},
+"{n} Meldungen": {
+"ar": "{n} أخبار",
+"en": "{n} reports",
+"pl": {
+"few": "{n} wiadomości",
+"many": "{n} wiadomości",
+"one": "{n} wiadomość"
+},
+"ru": {
+"few": "{n} сообщения",
+"many": "{n} сообщений",
+"one": "{n} сообщение"
+},
+"tr": "{n} haber",
+"uk": {
+"few": "{n} повідомлення",
+"many": "{n} повідомлень",
+"one": "{n} повідомлення"
+}
+},
+"{n} Nachrichten": {
+"ar": "{n} أخبار",
+"en": "{n} news items",
+"pl": "Wiadomości: {n}",
+"ru": "Новостей: {n}",
+"tr": "{n} haber",
+"uk": "Новин: {n}"
+},
+"{n} Vorgänge im Bundestag": {
+"ar": "{n} إجراءات في البوندستاغ",
+"en": "{n} Bundestag proceedings",
+"pl": {
+"few": "{n} procedury w Bundestagu",
+"many": "{n} procedur w Bundestagu",
+"one": "{n} procedura w Bundestagu"
+},
+"ru": {
+"few": "{n} процедуры в бундестаге",
+"many": "{n} процедур в бундестаге",
+"one": "{n} процедура в бундестаге"
+},
+"tr": "Federal Mecliste {n} işlem",
+"uk": {
+"few": "{n} процедури в бундестазі",
+"many": "{n} процедур у бундестазі",
+"one": "{n} процедура в бундестазі"
+}
+},
+"{n} geprüft": {
+"ar": "تم تدقيق {n}",
+"en": "{n} checked",
+"pl": "sprawdzono: {n}",
+"ru": "проверено: {n}",
+"tr": "{n} kontrol edildi",
+"uk": "перевірено: {n}"
+},
+"{n} neu": {
+"ar": "{n} جديد",
+"en": "{n} new",
+"pl": "nowe: {n}",
+"ru": "новых: {n}",
+"tr": "{n} yeni",
+"uk": "нових: {n}"
+},
+"{n} von {m} Mediengruppen": {
+"ar": "{n} من {m} مجموعات إعلامية",
+"en": "{n} of {m} media groups",
+"pl": "{n} z {m} grup mediów",
+"ru": "{n} из {m} групп СМИ",
+"tr": "{m} medya grubundan {n}",
+"uk": "{n} з {m} груп ЗМІ"
+},
+"{n} weitere anzeigen": {
+"ar": "عرض {n} أخرى",
+"en": "show {n} more",
+"pl": "pokaż {n} więcej",
+"ru": "показать ещё {n}",
+"tr": "{n} tane daha göster",
+"uk": "показати ще {n}"
+},
+"{n} wichtige Themen": {
+"ar": "{n} مواضيع مهمة",
+"en": "{n} important topics",
+"pl": {
+"few": "{n} ważne tematy",
+"many": "{n} ważnych tematów",
+"one": "{n} ważny temat"
+},
+"ru": {
+"few": "{n} важные темы",
+"many": "{n} важных тем",
+"one": "{n} важная тема"
+},
+"tr": "{n} önemli konu",
+"uk": {
+"few": "{n} важливі теми",
+"many": "{n} важливих тем",
+"one": "{n} важлива тема"
+}
+},
+"{x} Mio. € von {y} Mio. €": {
+"ar": "{x} مليون € من {y} مليون €",
+"en": "€{x} m of €{y} m",
+"pl": "{x} mln € z {y} mln €",
+"ru": "{x} млн € из {y} млн €",
+"tr": "{y} milyon €'nun {x} milyon €'su",
+"uk": "{x} млн € з {y} млн €"
+},
+"{x}: nicht abgestimmt": {
+"ar": "{x}: لم يصوّت",
+"en": "{x}: did not vote",
+"pl": "{x}: nie głosował(a)",
+"ru": "{x}: не голосовал(а)",
+"tr": "{x}: oy kullanmadı",
+"uk": "{x}: не голосував(ла)"
+},
+"· ohne Konto, in jeder Feed-App": {
+"ar": "· دون حساب، في أي تطبيق للخلاصات",
+"en": "· no account needed, in any feed app",
+"pl": "· bez konta, w każdym czytniku RSS",
+"ru": "· без регистрации, в любом RSS-приложении",
+"tr": "· hesap gerekmez, her besleme uygulamasında",
+"uk": "· без реєстрації, у будь-якому RSS-застосунку"
+},
+"Überblick zum Ereignis": {
+"ar": "نظرة عامة على الحدث",
+"en": "Overview of the event",
+"pl": "Przegląd wydarzenia",
+"ru": "Обзор события",
+"tr": "Olaya genel bakış",
+"uk": "Огляд події"
+},
+"Übernehmen": {
+"ar": "تطبيق",
+"en": "Apply",
+"pl": "Zastosuj",
+"ru": "Применить",
+"tr": "Uygula",
+"uk": "Застосувати"
+},
+"Überspringen": {
+"ar": "تخطي",
+"en": "Skip",
+"pl": "Pomiń",
+"ru": "Пропустить",
+"tr": "Atla",
+"uk": "Пропустити"
+},
+"Überweisung": {
+"ar": "الإحالة إلى اللجنة",
+"en": "Referral to committee",
+"pl": "Skierowanie do komisji",
+"ru": "Передача в комитет",
+"tr": "Komisyona havale",
+"uk": "Передача до комітету"
+},
+"Überwiesen": {
+"ar": "أُحيل",
+"en": "Referred",
+"pl": "Skierowano",
+"ru": "Передано",
+"tr": "Havale edildi",
+"uk": "Передано"
+},
+"äußert sich jetzt": {
+"ar": "يدلي بتصريح الآن",
+"en": "commenting now",
+"pl": "wypowiada się teraz",
+"ru": "высказывается сейчас",
+"tr": "şimdi açıklama yapıyor",
+"uk": "висловлюється зараз"
+},
+"– nicht im Programm": {
+"ar": "– غير وارد في البرنامج",
+"en": "– not in the manifesto",
+"pl": "– brak w programie",
+"ru": "– нет в программе",
+"tr": "– programda yok",
+"uk": "– немає в програмі"
+},
+"← Themen": {
+"ar": "→ المواضيع",
+"en": "← Topics",
+"pl": "← Tematy",
+"ru": "← Темы",
+"tr": "← Konular",
+"uk": "← Теми"
+}
+}
