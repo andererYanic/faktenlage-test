@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deine Abgeordneten – Faktenlage</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { color-scheme: light dark; --text: #1d1d1f; --leise: #5c5c66; --rand: #d9d9e0; --grund: #fff; --link: #0b57d0; }
+  @media (prefers-color-scheme: dark) { :root { --text: #ececf1; --leise: #a9a9b5; --rand: #3a3a44; --grund: #17171c; --link: #8ab4f8; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 12px; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--text); background: var(--grund); overflow-wrap: break-word; }
+  h1 { font-size: 1.05rem; margin: 0 0 8px; }
+  form { display: flex; gap: 6px; margin-bottom: 10px; }
+  input { flex: 1; min-width: 0; padding: 8px; font: inherit; border: 1px solid var(--rand); border-radius: 6px; background: transparent; color: inherit; }
+  button { padding: 8px 12px; font: inherit; border: 1px solid var(--rand); border-radius: 6px; background: transparent; color: inherit; cursor: pointer; }
+  button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  .wk { border-top: 1px solid var(--rand); padding: 8px 0; }
+  .wk h2 { font-size: .95rem; margin: 0 0 4px; }
+  .zeile { display: flex; justify-content: space-between; gap: 8px; padding: 3px 0; }
+  .zeile span:last-child { color: var(--leise); text-align: right; }
+  a { color: var(--link); }
+  .leise, footer { color: var(--leise); font-size: .85rem; }
+  footer { margin-top: 8px; }
+</style>
+</head>
+<body>
+<h1>Deine Abgeordneten im Bundestag</h1>
+<form id="f" role="search" aria-label="Ort oder Postleitzahl">
+  <label for="q" class="leise" hidden>Ort oder Postleitzahl</label>
+  <input id="q" name="ort" placeholder="Ort oder PLZ" autocomplete="address-level2" aria-label="Ort oder Postleitzahl">
+  <button>Suchen</button>
+</form>
+<div id="e" aria-live="polite"></div>
+<footer>Daten: Faktenlage, amtliche Quellen (Bundeswahlleiterin, Deutscher Bundestag). <a id="app" href="./" target="_blank" rel="noopener">Mehr in der App</a></footer>
+<script>
+(() => {
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const cache = {};
+  // Geschlossener Test (zugang.json vorhanden): Daten verschlüsselt; Schlüssel wie in der App (gemerkt oder Passwort)
+  let TEST = null, KEY = null;
+  const SPEICHER = "faktenlage-testschluessel";
+  const b64 = (b) => Uint8Array.from(atob(b), (c) => c.charCodeAt(0));
+  const ent = async (buf) => { const u = new Uint8Array(buf); return crypto.subtle.decrypt({ name: "AES-GCM", iv: u.slice(0, 12) }, KEY, u.slice(12)); };
+  const passt = async () => { try { await ent(b64(TEST.pruef).buffer); return true; } catch { return false; } };
+  async function testBereit() {
+    if (TEST === null) TEST = await fetch("zugang.json").then((r) => (r.ok ? r.json() : false)).catch(() => false);
+    if (!TEST || KEY) return true;
+    let roh = null;
+    try { roh = sessionStorage.getItem(SPEICHER) || localStorage.getItem(SPEICHER); } catch { /* blockiert */ }
+    if (roh) { KEY = await crypto.subtle.importKey("raw", b64(roh), "AES-GCM", false, ["decrypt"]); if (await passt()) return true; KEY = null; }
+    const pw = prompt("Testfassung: Passwort");
+    if (!pw) return false;
+    const basis = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveBits"]);
+    const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: b64(TEST.salt), iterations: TEST.iterationen }, basis, 256);
+    KEY = await crypto.subtle.importKey("raw", bits, "AES-GCM", false, ["decrypt"]);
+    if (await passt()) return true;
+    KEY = null; return false;
+  }
+  const lade = (p) => cache[p] || (cache[p] = testBereit().then((ok) => {
+    if (!ok) throw new Error("Passwort fehlt oder stimmt nicht");
+    return fetch(`daten/${p}`);
+  }).then(async (r) => {
+    if (!r.ok) throw new Error(r.status);
+    return TEST ? JSON.parse(new TextDecoder().decode(await ent(await r.arrayBuffer()))) : r.json();
+  }).catch((e) => { delete cache[p]; throw e; }));
+  const box = document.getElementById("e");
+  const zeilen = (w) => (w.hinweis ? `<p class="leise">${esc(w.hinweis)}</p>` : "") + w.abgeordnete.map((a) => {
+    const n = a.person_id ? `<a href="./#/person/${a.person_id}" target="_blank" rel="noopener">${esc(a.name)}</a>` : esc(a.name);
+    return `<div class="zeile"><span>${n}</span><span>${esc(a.fraktion || "")} · ${esc(a.art)}</span></div>`;
+  }).join("") || `<p class="leise">Keine Angabe.</p>`;
+  async function suche(q) {
+    q = q.trim();
+    if (!q) { box.innerHTML = ""; return; }
+    box.innerHTML = `<p class="leise">Suche …</p>`;
+    try {
+      let nummern = [];
+      if (/^\d{5}$/.test(q)) {
+        const karte = await lade("wahlkreise/plz.json").catch(() => ({}));
+        nummern = (karte[q] || []).map((t) => t[0]);
+      }
+      const orte = await lade("wahlkreise/orte.json");
+      const s = q.toLowerCase();
+      if (!nummern.length) {
+        const t = orte.filter((o) => /^\d{5}$/.test(q) ? o.plz === q
+          : o.gemeinde.toLowerCase().startsWith(s) || (o.teil || "").toLowerCase().startsWith(s));
+        nummern = [...new Set(t.map((o) => o.wahlkreis_nr))];
+      }
+      nummern = nummern.slice(0, 4);
+      if (!nummern.length) { box.innerHTML = `<p class="leise">Nichts gefunden. Bitte den Ortsnamen eingeben.</p>`; return; }
+      const wks = await Promise.all(nummern.map((n) => lade(`wahlkreise/${n}.json`)));
+      box.innerHTML = wks.map((w) => `<div class="wk"><h2>Wahlkreis ${w.wahlkreis_nr}: ${esc(w.wahlkreis)}</h2>
+        <p class="leise">${esc(w.land)}</p>${zeilen(w)}</div>`).join("");
+    } catch (err) {
+      box.innerHTML = `<p class="leise">Daten nicht erreichbar.</p>`;
+    }
+  }
+  document.getElementById("f").addEventListener("submit", (ev) => { ev.preventDefault(); suche(document.getElementById("q").value); });
+  const start = new URLSearchParams(location.search).get("ort") || new URLSearchParams(location.search).get("plz");
+  if (start) { document.getElementById("q").value = start; suche(start); }
+})();
+</script>
+</body>
+</html>
